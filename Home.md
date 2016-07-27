@@ -2,7 +2,7 @@ Welcome to the hm3/cypht wiki!
 
 Information about this project is at our website:
 
-http://cypht.org
+https://cypht.org
 
 Code documentation can be found here:
 
