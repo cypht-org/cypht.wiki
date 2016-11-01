@@ -1,6 +1,6 @@
-Welcome to the hm3/cypht wiki!
+Welcome to the Cypht wiki
 
-You can find lots of information about Cypht at our website, including code documentation, unit test status, install instructions, and license details:
+This is a work in progress, so there isn't much to see here yet. You can find lots of information about Cypht at our website, including code documentation, unit test status, install instructions, and license details:
 
 https://cypht.org
 
