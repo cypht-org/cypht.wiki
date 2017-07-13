@@ -1,6 +1,8 @@
+
+### Summary
 Using Oauth2 over IMAP is a great way to allow Cypht to access your E-mail accounts without having to supply a password. Unfortunately there are only 2 providers I know of that support this feature: Gmail and Outlook.com. Setting up Oauth2 requires some additional configuration over a basic install. I would recommend first making sure you have a functional Cypht site before setting this up to simplify troubleshooting.
 
-#### Create the app with the E-mail provider
+### Create the app with the E-mail provider
 The first step is to create an "app" at Gmail or Outlook.com. This provides you with the client secret and client id you need to establish the Oauth2 process. For Gmail this can be done here:
 
  https://console.developers.google.com/project
@@ -11,12 +13,12 @@ and for Outlook.com here:
 
 You will need to supply a "redirect URI" during this process. This should be the URL of your Cypht installation.
 
-#### Edit and move the oauth2.ini file
+### Edit and move the oauth2.ini file
 Next you need to edit the modules/imap/oauth2.ini file, and move it to the "app_data_dir" as defined in your hm3.ini file. Enter the client id and secret you got from the first step, and make sure the redirect_uri exactly matches what you entered when setting up your app.
 
 Now re-run the config_gen.php script which will find your oauth2.ini file and combine it into the site settings.
 
-#### Add an Oauth2 account
+### Add an Oauth2 account
 Login to Cypht and navigate to Settings -> Servers. Use the "Add an E-mail account" dialog at the top to select your provider and enter your E-mail address (note that this section requires the nux module set to be enabled, which is the default in the hm3.ini file).
 
 If everything is working correctly, you should be prompted to Enable access and should see the following:
