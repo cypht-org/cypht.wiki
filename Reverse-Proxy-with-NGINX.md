@@ -58,7 +58,7 @@ We also want to redirect requests from `http://[shortcut].my.domain` to `http://
 $ unsetenv VIRTUAL_DOMAIN INSTANCE APPLICATION_SERVER APPLICATION_PORT SHORTCUT SHORTCUT_DOMAIN
 ```
 
-## Try to use this for `nginx` serving `PHP` via `FASTCGI` ##
+### Try to use this for `nginx` serving `PHP` via `FASTCGI` ##
 
 - Configure `nginx` for Per-Instance Use Within a Virtual Domain
 
