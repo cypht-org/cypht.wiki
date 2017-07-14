@@ -1,4 +1,4 @@
-## Try to use this for `nginx` running as a reverse proxy
+### Try to use this for `nginx` running as a reverse proxy
 
 - Configure Nginx as Proxy for PHP Applications in a Sub-URI via SSL
 
