@@ -62,6 +62,35 @@ The "base dn" of the LDAP server
 ### Database
 Using a database to authenticate is a little harder to setup, but is a flexible way to configure logins. Using this authentication also allows you to create, delete, or change the account passwords using CLI scripts included in Cypht. Database access is done using PHP PDO, so any database back-end supported by PDO can be used. You will have to manually create the database and table. Examples for Mysql, Postgresql, and Sqlite are included in the hm3.sample.ini file. To use a database for authentication, set the auth_type value to `DB` in your hm3.ini file, and configure the following settings:
 
+
+Connection type. Can be "host" to connect to a hostname, or "socket" to connect to a unix socket.
+
+    db_connection_type=host
+
+Database host name or ip address. If db_connection_type is set to "socket", this value is ignored
+
+    db_host=127.0.0.1
+
+If db_connection_type is set to "socket", this should be the filesystem location of the unix socket file. If db_connection_type is set to "host" this value is ignored.
+
+    db_socket=/var/lib/mysqld/mysqld.sock
+
+Name of the database with the required tables
+
+    db_name=test
+
+User to connect to the database with
+
+    db_user=test
+
+Password to connect to the database with
+
+    db_pass=123456
+
+Database type. can be any supported PDO driver ; (http://php.net/manual/en/pdo.drivers.php)
+
+    db_driver=mysql
+
 ...
 
 ### Dynamic
