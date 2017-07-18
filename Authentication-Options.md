@@ -91,7 +91,21 @@ Database type. can be any supported PDO driver ; (http://php.net/manual/en/pdo.d
 
     db_driver=mysql
 
-...
+Then create the required table to hold users. Mysql/Sqlite and Postgresql examples can be found in the hm3.sample.ini (https://github.com/jasonmunro/cypht/blob/master/hm3.sample.ini) file. Here is the Mysql table definition:
+
+    CREATE TABLE hm_user (username varchar(250), hash varchar(250), primary key (username));
+
+Cypht includes 3 scripts to manage users from the command line:
+
+    php ./scripts/create_account.php <username> <password>
+    php ./scripts/delete_account.php <username>
+    php ./scripts/update_password.php <username> <password>
 
 ### Dynamic
+
+The dynamic module set allows users to authenticate against major E-mail providers, or to derive the E-mail server to login to using the site address, or by trying to auto-detect the correct mail server based on the domain used in the username. To use the dynamic login module set, you need to set the auth_type in your hm3.ini file to `dynamic`, and enable the dyanamic_login module. Then you need to edit the module specific ini file, move it to your app_data_dir as defined in your hm3.ini file, and rerun the config gen script. Details about the module specific settings can be found in the comments of the ini file here: 
+https://github.com/jasonmunro/cypht/blob/master/modules/dynamic_login/dynamic_login.ini
+
 ### Custom
+
+Need more flexibility? You can write your own authentication method for Cypht using the site module set. Set the auth_type setting in your hm3.ini file to `custom`, and enable the site module set. Next edit the modules/site/libs.php file (https://github.com/jasonmunro/cypht/blob/master/modules/site/lib.php#L101). This file contains a class called Custom_Auth, with a method called check_credentials that takes a username and password. This is where you can add your own custom logic to validate a login. Returning true from that method will log a user in, false will deny access.
