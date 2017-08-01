@@ -109,5 +109,7 @@ https://github.com/jasonmunro/cypht/blob/master/modules/dynamic_login/dynamic_lo
 ### Custom
 
 Need more flexibility? You can write your own authentication method for Cypht using the site module set. Set the auth_type setting in your hm3.ini file to `custom`, and enable the site module set. Next edit the modules/site/libs.php file:
+
 https://github.com/jasonmunro/cypht/blob/master/modules/site/lib.php#L101
+
 This file contains a class called Custom_Auth, with a method called check_credentials that takes a username and password. This is where you can add your own custom logic to validate a login. Returning true from that method will log a user in, false will deny access.
