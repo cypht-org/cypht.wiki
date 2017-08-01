@@ -72,4 +72,5 @@ Note that Memcached sessions have no built in way of cleaning up stale sessions 
 ### Custom
 You can write your own session handler for Cypht using the site module set. Set the session_type setting in your hm3.ini file to `custom`, and enable the site module set. Next edit the modules/site/libs.php file:
 https://github.com/jasonmunro/cypht/blob/master/modules/site/lib.php#L101
+
 This file contains a class called Custom_Session which by default extends the PHP based session (though it could extend the Memchached or database sessions as well). It has methods already in place that you can override to provide custom session support.
