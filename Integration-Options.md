@@ -2,4 +2,5 @@
 ### API login
 ### Custom sessions
 ### Custom authentication
-### Module sets
+### Site module set
+### INI settings
