@@ -43,13 +43,14 @@ Here is an example of how to do the first step of SSO in PHP:
         $ch = curl_init();
         curl_setopt($ch, CURLOPT_URL, $url);
         curl_setopt($ch, CURLOPT_POST, true);
+        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
         curl_setopt($ch, CURLOPT_POSTFIELDS, $post);
         $res = curl_exec($ch);
 
         // uncomment to troubleshoot problems
         //print_r(curl_error($ch));
 
-        return $res;
+        return json_decode($res);
     }
 
     print_r(request_login($url, $user, $pass, $api_key));
@@ -86,4 +87,12 @@ Using the results from step 1, and the shared api key defined in your hm3.ini fi
             </form>
     </body></html>
 
-Thats it! If you have problems or questions feel free to file an issue in our Github issue tracker.
+
+### Functional login option
+
+If you want to integrate Cypht into an existing PHP application, and Cypht will be hosted on the same subdomain, you can use a functional interface to log a user into Cypht when they login to your application. To use this option, first set disable_fingerprint to `true` in your hm3.ini file and rerun your config_gen.php script. Then from your application code, perform a cypht login with the following code:
+
+    require '<your path to Cypht>/modules/api_login/api.php';
+    cypht_login($user, $pass, $url);
+
+Where `$user` and `$pass` are the username and password of the user to login, and `$url` is the URL of your Cypht install.
