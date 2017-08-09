@@ -16,7 +16,7 @@ Also a shared key needs to be set to a random value. The shared key replaces the
 
 Now rerun the scripts/config_gen.php script to enable the module
 
-### Integration Step 1: Authentication
+### Integration step 1: authentication
 
 Here is an example of how to do the first step of SSO in PHP:
 
@@ -74,7 +74,7 @@ Here is an example of how to do the first step of SSO in PHP:
 
 If hm_id and hm_session keys are not empty, the user successfully authenticated to Cypht. Cypht supports a number of different authentication methods, and you can roll your own using the site module set. You will need to save the hm_id and hm_session values to be used when a user wants to access Cypht from your application.
 
-### Integration Setp 2: Accessing Cypht with SSO
+### Integration step 2: accessing Cypht with SSO
 
 Using the results from step 1, and the shared api key defined in your hm3.ini file, you can automatically log a user into Cypht from your application with the following form:
 
