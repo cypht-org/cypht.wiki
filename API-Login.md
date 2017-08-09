@@ -90,9 +90,12 @@ Using the results from step 1, and the shared api key defined in your hm3.ini fi
 
 ### Functional login option
 
-If you want to integrate Cypht into an existing PHP application, and Cypht will be hosted on the same subdomain, you can use a functional interface to log a user into Cypht when they login to your application. To use this option, first set disable_fingerprint to `true` in your hm3.ini file and rerun your config_gen.php script. Then from your application code, perform a cypht login with the following code:
+If you want to integrate Cypht into an existing PHP application, and Cypht will be hosted on the same subdomain, you can use a functional interface to log a user into Cypht when they login to your application. To use this option, first set disable_fingerprint to `true`, and disable the idle_timeout module set, both in your hm3.ini file, and rerun your config_gen.php script. Then from your application code, perform a cypht login with the following code:
 
     require '<your path to Cypht>/modules/api_login/api.php';
     cypht_login($user, $pass, $url);
 
-Where `$user` and `$pass` are the username and password of the user to login, and `$url` is the URL of your Cypht install.
+Where `$user` and `$pass` are the username and password of the user to login, and `$url` is the URL of your Cypht install. Logging a user out can be done with the cypht_logout() function:
+
+    require '<your path to Cypht>/modules/api_login/api.php';
+    cypht_logout();
