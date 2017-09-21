@@ -5,7 +5,7 @@ Cypht encrypts data on the server by default, which means that data saved on the
 This data is encrypted with AES-256-CBC, encrypt-then-MAC, and PBKDF2 key derivation. The session encryption key is a long random string generated on login and stored in a secure cookie. The persistent data encryption key is your clear text password to Cypht (stretched with PBKDF2). This ensures that the key is not available on the same server as the encrypted data, and that each user has a unique key value. It is not possible to recover a user's permanent settings if the password is lost.
 
 ### Passwords
-Passwords are hashed with PHP's password_hash if avilable, otherwise they are hashed with 86000 rounds of PBKDF2 with a salt.
+If you use Cypht's built in authentication using a database, stored passwords are hashed with PHP's password_hash if available, otherwise they are hashed with 86000 rounds of PBKDF2 with a salt.
 
 ### Ajax requests
 Cypht should be run over TLS, but because private data like the contents or an E-mail are always sent using AJAX requests, you can optionally encrypt these. We use the same encryption configuration as we do for sessions and settings, and the payload is converted in the browser using forge.js. The encryption key is a long random string embedded in the HTML of the page that made the AJAX request.
