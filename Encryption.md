@@ -11,4 +11,4 @@ If you use Cypht's built in authentication using a database, stored passwords ar
 Cypht should be run over TLS, but because private data like the contents or an E-mail are always sent using AJAX requests, you can optionally encrypt these. We use the same encryption configuration as we do for sessions and settings, and the payload is converted in the browser using forge.js. The encryption key is a long random string embedded in the HTML of the page that made the AJAX request.
 
 ### Local storage
-Cypht uses local storage as a cache for HTML snippets including message lists and E-mail contents. This can optionally be encrypted and uses the same process and key as AJAX request encryption.
+Cypht uses local storage as a cache for HTML snippets including message lists and E-mail contents. This can optionally be encrypted and uses the same process and key as AJAX request encryption. Cypht only uses session based local storage, so closing the browser will destroy anything stored there.
