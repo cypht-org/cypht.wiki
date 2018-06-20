@@ -5,6 +5,8 @@ Cypht ships with an "api login" module set to make it possible to integrate Cyph
 
 The API login procedure uses a 2 step process to facilitate SSO. The first step is to make an HTTP POST request to a specific endpoint in Cypht with the username and password to perform authentication. The second step is to do another HTTP POST request to Cypht when users wants to access webmail, that uses the results of the first request. Users can still login normally even with the API login module set activated.
 
+**Note that the idle_timer module set currently does not play nice with API logins, be sure to disable that module set in your hm3.ini!**
+
 ### Configuration
 The api login module needs to be enabled in the site hm3.ini file by uncommenting the following line:
 
