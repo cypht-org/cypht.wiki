@@ -11,7 +11,7 @@ For example if we have the following in our hm3.ini file:
     
     app_data_dir=/var/lib/cypht/app_data
     db_driver=sqlite
-    db_socket=/var/lib/cypht/app_data/cypyht.db
+    db_socket=/var/lib/cypht/app_data/cypht.db
 
 And our webserver software runs as the user `www-data` on a Linux like system, we can put the SQLite database in the app_data directory. The www-data user must have full permission to the app_data directory (read/write/execute) and at least read/write permissions to the file itself. For example:
 
