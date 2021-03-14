@@ -9,16 +9,16 @@ The db_socket path is important and has some restrictions. Cypht enables special
 
 For example if we have the following in our hm3.ini file:
     
-    app_data_dir=/var/lib/cypht/app_data
+    app_data_dir=/var/lib/hm3/app_data
     db_driver=sqlite
-    db_socket=/var/lib/cypht/app_data/cypht.db
+    db_socket=/var/lib/hm3/app_data/cypht.db
 
 And our webserver software runs as the user `www-data` on a Linux like system, we can put the SQLite database in the app_data directory. The www-data user must have full permission to the app_data directory (read/write/execute) and at least read/write permissions to the file itself. For example:
 
-    sudo touch /var/lib/cypht/app_data/cypht.db
-    sudo chown -R www-data /var/lib/cypht/app_data
-    sudo chmod 744 /var/lib/cypht/app_data
-    sudo chmod 644 /var/lib/cypht/app_data/cypht.db
+    sudo touch /var/lib/hm3/app_data/cypht.db
+    sudo chown -R www-data /var/lib/hm3/app_data
+    sudo chmod 744 /var/lib/hm3/app_data
+    sudo chmod 644 /var/lib/hm3/app_data/cypht.db
 
 Notes:
 - the group and world permissions of "4" in chmod are not required
