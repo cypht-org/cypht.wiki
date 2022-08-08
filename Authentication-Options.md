@@ -22,24 +22,6 @@ True or false if the IMAP service is over TLS (blank is the same as false)
     imap_auth_tls=
 
 
-### POP3
-POP3 authentication is exactly like IMAP except of course it uses a pre-configured POP3 server to validate the user and password. Change the auth_type to `POP3` in your hm3.ini, and configure the following settings:
-
-The name assigned to the server after you login
-
-    pop3_auth_name=localhost
-The hostname or IP address of the POP3 server
-
-    pop3_auth_server=localhost
-
-The port the POP3 server is listening on
-
-    pop3_auth_port=110
-
-True or false if the POP3 service is over TLS (blank is the same as false)
-
-    pop3_auth_tls=
-
 ### LDAP
 Cypht can attempt to bind to an LDAP server to perform authentication. In order to use this you must set the auth_type to `LDAP` and configure the following settings:
 
