@@ -1,5 +1,5 @@
 Please list below any integrations of Cypht with or within other applications
-* http://dev.tiki.org/Cypht-integration
+* https://doc.tiki.org/Cypht
 
 In discussion
 * CodeIgniter: https://github.com/jasonmunro/cypht/issues/266
