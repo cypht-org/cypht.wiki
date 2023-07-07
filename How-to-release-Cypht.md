@@ -2,7 +2,7 @@ This page is to document the steps to generate a Cypht release.
 
 Scripts to evaluate:
 * https://github.com/cypht-org/cypht/blob/master/scripts/code_check.sh
-* https://github.com/cypht-org/cypht/blob/master/scripts/release_changes.sh
+
 * https://github.com/cypht-org/cypht/blob/master/scripts/commit_check.sh
 
 Steps for 1.4.x:
@@ -19,4 +19,5 @@ Important URLs for Cypht 1.3.0:
 * https://github.com/cypht-org/cypht/tree/v1.3.0
 
 Deprecated:
-* We won't use anymore: https://github.com/cypht-org/cypht/blob/master/scripts/build_changelog.sh 
+* https://github.com/cypht-org/cypht/blob/master/scripts/build_changelog.sh 
+* https://github.com/cypht-org/cypht/blob/master/scripts/release_changes.sh
