@@ -2,11 +2,11 @@ This page is to document the steps to generate a Cypht release.
 
 Scripts to evaluate:
 * https://github.com/cypht-org/cypht/blob/master/scripts/code_check.sh
-
 * https://github.com/cypht-org/cypht/blob/master/scripts/commit_check.sh
 
 Steps for 1.4.x:
 * Release a version of https://github.com/cypht-org/php-sieve-manager and use that in Cypht
+* Run all tests and make sure all is well
 * Create branch 1.4.x and make necessary commits in this new branch
 * ["stability": "dev", in composer.json](https://github.com/cypht-org/cypht/blob/master/composer.json#L8C5-L8C24) even though it doesn't exist in https://getcomposer.org/doc/04-schema.md
 * Release 1.4.0: https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository
