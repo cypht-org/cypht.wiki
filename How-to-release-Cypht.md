@@ -9,7 +9,7 @@ Scripts to evaluate:
 Steps for 1.4.x
 * Release a version of https://github.com/cypht-org/php-sieve-manager and use that in Cypht
 * Create branch 1.4.x and make necessary commits in this new branch
-* [https://github.com/cypht-org/cypht/blob/master/composer.json#L8C5-L8C24|"stability": "dev", in composer.json] even though it doesn't exist in https://getcomposer.org/doc/04-schema.md
+* ["stability": "dev", in composer.json](https://github.com/cypht-org/cypht/blob/master/composer.json#L8C5-L8C24) even though it doesn't exist in https://getcomposer.org/doc/04-schema.md
 * Release 1.4.0
 ** https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository
 * Update documentation to reflect that we now have 1.4.x and master. Ex.: https://github.com/cypht-org/cypht/blob/master/INSTALL
