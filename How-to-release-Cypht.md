@@ -14,7 +14,7 @@ Steps for 1.4.x:
 
 Important URLs for Cypht 1.4.0:
 * https://github.com/cypht-org/cypht/releases/tag/v1.4.0
-* https://packagist.org/packages/jason-munro/cypht
+* https://packagist.org/packages/jason-munro/cypht#v1.4.0
 * https://github.com/cypht-org/cypht/tree/v1.4.0
 
 Important URLs for Cypht 1.3.0:
