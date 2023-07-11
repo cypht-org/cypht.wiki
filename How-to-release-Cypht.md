@@ -10,7 +10,7 @@ Steps for 1.4.x:
 * Create branch 1.4.x and make necessary commits in this new branch (done)
 * ["stability": "dev", in composer.json](https://github.com/cypht-org/cypht/blob/master/composer.json#L8C5-L8C24) even though it doesn't exist in https://getcomposer.org/doc/04-schema.md - changed minimum-stability to stable.
 * Release 1.4.0: https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository (done: https://github.com/cypht-org/cypht/releases/tag/v1.4.0)
-* Update documentation to reflect that we now have 1.4.x and master. Ex.: https://github.com/cypht-org/cypht/blob/master/INSTALL
+* Update documentation to reflect that we now have 1.4.x and master. Ex.: https://github.com/cypht-org/cypht/blob/master/INSTALL (Note: this is more developer documentation than end-user one. We should have a getting started page for developers where we explain where to commit or base their MRs on.)
 
 Important URLs for Cypht 1.4.0:
 * https://github.com/cypht-org/cypht/releases/tag/v1.4.0
