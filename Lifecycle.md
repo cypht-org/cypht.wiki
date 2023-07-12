@@ -5,7 +5,7 @@ Cypht has two active branches:
 About the process:
 * We follow the general principles of https://semver.org/
 * Releases to the stable branch can happen any time (1.4.1, 1.4.2, ...)
-* Every 3 to 12 months, a new branch is created and it becomes the new stable branch. The previous branch is no longer supported.
+* Every 4 to 8 months, a new branch is created and it becomes the new stable branch. The previous branch is no longer supported.
 
 
 Medium term:
