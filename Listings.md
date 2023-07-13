@@ -5,7 +5,7 @@ Cypht is listed at places such as:
 * https://alternativeto.net/software/cypht/
 * https://bestpractices.coreinfrastructure.org/en/projects/127
 * https://www.findbestopensource.com/product/jasonmunro-cypht
-* https://project-awesome.org/Kickball/awesome-selfhosted
+* https://project-awesome.org/awesome-selfhosted/awesome-selfhosted#communication---email---webmail-clients
 * Seen Cypht listed elsewhere? Please add the link here
 
 Goals of this page
