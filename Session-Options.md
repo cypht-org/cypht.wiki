@@ -46,7 +46,7 @@ Database type. can be any supported PDO driver ; (http://php.net/manual/en/pdo.d
 
     db_driver=mysql
 
-Then create the required table to hold sessions. Mysql/Sqlite and Postgresql examples can be found in the hm3.sample.ini (https://github.com/jasonmunro/cypht/blob/master/hm3.sample.ini) file. Here is the Mysql table definition:
+Then create the required table to hold sessions. Mysql/Sqlite and Postgresql examples can be found in the hm3.sample.ini (https://github.com/cypht-org/cypht/blob/master/hm3.sample.ini) file. Here is the Mysql table definition:
 
     CREATE TABLE hm_user_session (hm_id varchar(250), data longblob, date timestamp, primary key (hm_id));
 
@@ -71,6 +71,6 @@ Note that Memcached sessions have no built in way of cleaning up stale sessions 
 
 ### Custom
 You can write your own session handler for Cypht using the site module set. Set the session_type setting in your hm3.ini file to `custom`, and enable the site module set. Next edit the modules/site/libs.php file:
-https://github.com/jasonmunro/cypht/blob/master/modules/site/lib.php#L101
+https://github.com/cypht-org/cypht/blob/master/modules/site/lib.php#L101
 
 This file contains a class called Custom_Session which by default extends the PHP based session (though it could extend the Memchached or database sessions as well). It has methods already in place that you can override to provide custom session support.
