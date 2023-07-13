@@ -5,7 +5,7 @@ Cypht has a number of integration options to help customize the program, and int
 
 ### API login
 
-The API login module set provides provides a REST interface to allow single sign on from other applications. This can be performed from any application that can make an HTTP request, and create an HTML form with the results of that request. It also provides a functional interface to do single sign on with a PHP application running on the same subdomain. More details can be found at the API login request wiki page: https://github.com/jasonmunro/cypht/wiki/API-Login
+The API login module set provides provides a REST interface to allow single sign on from other applications. This can be performed from any application that can make an HTTP request, and create an HTML form with the results of that request. It also provides a functional interface to do single sign on with a PHP application running on the same subdomain. More details can be found at the API login request wiki page: https://github.com/cypht-org/cypht/wiki/API-Login
 
 ### Site module set
 
