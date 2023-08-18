@@ -14,3 +14,6 @@ Medium term:
   * The Cypht license has been aligned to be the same as Tiki, to facilitate integration and code sharing. It was GPL and became LGPL.
   * In the future, we'll likely implement some [long term support LTS versions like Tiki](https://tiki.org/Tiki-Versions).
   * We'll converge the [dependencies](https://github.com/cypht-org/cypht/blob/master/composer.json#L25)
+
+
+Historical information: Until 2023, Cypht mostly had just a master branch which was kept quite stable, and infrequent stable releases were made from this, like 1.3.O
