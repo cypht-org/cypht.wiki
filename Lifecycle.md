@@ -15,5 +15,4 @@ Medium term:
   * In the future, we'll likely implement some [long term support LTS versions like Tiki](https://tiki.org/Tiki-Versions).
   * We'll converge the [dependencies](https://github.com/cypht-org/cypht/blob/master/composer.json#L25)
 
-
-Historical information: Until 2023, Cypht mostly had just a master branch which was kept quite stable, and infrequent stable releases were made from this, like 1.3.O
+Historical information: Until 2023, Cypht mostly had just a master branch which was kept quite stable, and infrequent stable releases were made from this, like 1.3.O. But these branches didn't really live / receive bug fixes. 
