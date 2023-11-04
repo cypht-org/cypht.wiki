@@ -6,7 +6,7 @@ About the process:
 * We follow the general principles of https://semver.org/
 * All commits start in master, and bug fixes can be backported to the stable branch.
 * Releases to the stable branch can happen any time (1.4.1, 1.4.2, ...).
-* Every 4 to 8 months, a new branch is created from master and it becomes the new stable branch. The previous branch is no longer supported.
+* Every 4 to 8 months, a new branch is created from master and it becomes the new stable branch. The previous stable branch is no longer supported.
 
 
 Medium term:
