@@ -1,6 +1,6 @@
 Cypht has two active branches:
 * Dev: Master from https://github.com/cypht-org/cypht/commits/master
-* Stable: 2.x, 3.x, 4.x, etc.
+* Stable: [1.4.x](https://github.com/cypht-org/cypht/commits/1.4.x) (which will later become 2.x and then 3.x, etc.)
 
 Released stable versions are numbered like this: 2.0, 2.1, 2.2, 3.0, 3.1, etc. (Previously, it was 1.3.0, 1.3.1, 1.4.0, 1.4.1)
 
