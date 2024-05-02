@@ -8,7 +8,12 @@ About the process:
 * Critical bug fixes and security fixes can be backported to Old Stable
 * Releases to the stable branch can happen at any time (2.1.0, 2.2.0, ...). These releases will generally contain both bugs fixes and non-disruptive (and usually optional) new features, but there could be a 2.1.1 which would be just a bug fix or security fix
 * Every 6 to 8 months, a new branch is created from master and it becomes the new stable branch. Because .0 releases can sometimes be buggy, the previous stable branch is supported until the x.1 release of the next branch. Ex.: branch 2.x is End of Life (EoL) when Cypht 3.1.0 is released.
-* Historical information: Until 2023, Cypht mostly had just a master branch which was kept quite stable, and infrequent stable releases were made from this, like 1.3.0. But these branches didn't really live / receive bug fixes. 
+* Historical information: Until 2023, Cypht mostly had just a master branch which was kept quite stable, and infrequent stable releases were made from this, like 1.3.0. But these branches didn't really live / receive bug fixes.
+
+Releases:
+* Patch releases 2.0.1, 2.0.2, etc. can be frequent and include bug fixes only
+* Minor releases 2.1.0, 2.2.0, etc. might be frequent and include enhancements, new features and fixes
+* Major releases like 3.0.0 will happen after significant changes, backward incompatible changes or major refactoring happens.
 
 Medium term:
 * Cypht is the webmail used for [Tiki Wiki CMS Groupware](https://tiki.org). Part of the Tiki community is [actively involved in Cypht development](https://unencumberedbyfacts.com/2023/06/14/cypht-rebooted/). Here is [why Tiki picked Cypht](https://doc.tiki.org/Roundcube-vs-Cypht) (Tiki had a webmail since the early days but it was buggy, lacked features and was not improving.) While Cypht remains an independent project, it is to be expected that Tiki will influence Cypht for future development. For example:
