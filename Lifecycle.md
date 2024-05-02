@@ -15,6 +15,20 @@ Releases:
 * Minor releases 2.1.0, 2.2.0, etc. might be frequent and include enhancements, new features and fixes
 * Major releases like 3.0.0 will happen after significant changes, backward incompatible changes or major refactoring happens.
 
+2.0.x is no longer supported once 2.1.0 is released.
+
+Chronologically:
+
+We will do normally do:
+2.0.0 > 2.1.0 > 2.2.0 -> 2.3.0
+
+Exceptionally, we may do:
+2.0.0 -> 2.0.1 -> 2.1.0 -> 2.2.0 -> 2.3.0
+
+But we will not do:
+2.0.0 -> 2.0.1 -> 2.1.0 -> 2.0.2 -> 2.2.0 -> 2.3.0
+
+
 Medium term:
 * Cypht is the webmail used for [Tiki Wiki CMS Groupware](https://tiki.org). Part of the Tiki community is [actively involved in Cypht development](https://unencumberedbyfacts.com/2023/06/14/cypht-rebooted/). Here is [why Tiki picked Cypht](https://doc.tiki.org/Roundcube-vs-Cypht) (Tiki had a webmail since the early days but it was buggy, lacked features and was not improving.) While Cypht remains an independent project, it is to be expected that Tiki will influence Cypht for future development. For example:
   * The [Cypht license has been aligned to be the same as Tiki](https://github.com/cypht-org/cypht/issues/333), to facilitate integration and code sharing. It was GPL and became LGPL.
