@@ -1,13 +1,13 @@
 As of 2024-05-01, Cypht has 3 active branches:
 * Dev: Master from https://github.com/cypht-org/cypht/commits/master
 * Stable: [2.0.x](https://github.com/cypht-org/cypht/commits/2.0.x)
-* Old Stable: [1.4.x](https://github.com/cypht-org/cypht/commits/1.4.x)
+* Old Stable: [1.4.x](https://github.com/cypht-org/cypht/commits/1.4.x) with Long Term Support (LTS) security fixes until 2025-05-01
 
 About the process:
-* All commits start in master, and bug fixes can be backported to the stable branch
-* Critical bug fixes and security fixes can be backported to Old Stable
-* Releases to the stable branch can happen at any time (2.1.0, 2.2.0, ...). These releases will generally contain both bugs fixes and non-disruptive (and usually optional) new features, but there could be a 2.1.1 which would be just a bug fix or security fix
-* When there are significant changes, backward incompatible changes or major refactoring happens, a new major branch will be created from master and it becomes the new stable branch. Because .0 releases can sometimes be buggy, the previous stable branch is supported until the x.1 release of the next branch. Ex.: branch 2.x is End of Life (EoL) when Cypht 3.1.0 is released.
+* All commits start in master, and bug fixes can be backported to the Stable branch
+* Security fixes can be backported to Old Stable. Most active developers will focus on Dev and Stable, thus Old Stable will get little attention except for security fixes.
+* Releases to the Stable branch can happen at any time (2.1.0, 2.2.0, ...). These releases will generally contain both bugs fixes and non-disruptive (and usually optional) new features, but there could be a 2.1.1 which would be just a bug fix or security fix
+* When there is a significant change, a backward incompatible change or a major refactoring, a new major branch will be created from master and it becomes the new Stable branch. The previous Stable branch is supported (security fixes) for 1 year.
 * Historical information: Until 2023, Cypht mostly had just a master branch which was kept quite stable, and infrequent stable releases were made from this, like 1.3.0. But these branches didn't really live / receive bug fixes.
 
 Releases:
@@ -31,15 +31,15 @@ But we will not do:
 
 I (Marc Laporte) think this follows the general principles of https://semver.org/ If there are any incompatibilities, please indicate in this wiki page.
 
-While there is no pre-determined timeline for new major releases, I (Marc Laporte) expect it will happen every 8 to 16 months, because I expect we'll want to make major changes at that frequency. There is a new PHP version every year so sooner or later, we need to [bump the requirements](https://github.com/cypht-org/cypht/issues/977) and take advantage of modern PHP versions. We also have many planned innovations: while upgrades  will be easy for Cypht standalone users, there will be times where integrators (like how [Tiki integrated Cypht](https://doc.tiki.org/Cypht)) will have to adapt.
+While there is no predetermined timeline for new major releases, I (Marc Laporte) expect it will happen every 8 to 16 months, because I expect we'll want to make major changes at that frequency. There is a new PHP version every year so sooner or later, we need to [bump the requirements](https://github.com/cypht-org/cypht/issues/977) and take advantage of modern PHP versions. We also have many [planned innovations](https://github.com/cypht-org/cypht/milestone/4) and at least of these is bound to trigger a major version. While upgrades will be easy for Cypht standalone users, there will be times where integrators (like how [Tiki integrated Cypht](https://doc.tiki.org/Cypht)) will have to adapt.
 
 Medium term:
 * Cypht is the webmail used for [Tiki Wiki CMS Groupware](https://tiki.org). Part of the Tiki community is [actively involved in Cypht development](https://unencumberedbyfacts.com/2023/06/14/cypht-rebooted/). Here is [why Tiki picked Cypht](https://doc.tiki.org/Roundcube-vs-Cypht) (Tiki had a webmail since the early days but it was buggy, lacked features and was not improving.) While Cypht remains an independent project, it is to be expected that Tiki will influence Cypht for future development. For example:
   * The [Cypht license has been aligned to be the same as Tiki](https://github.com/cypht-org/cypht/issues/333), to facilitate integration and code sharing. It was GPL and became LGPL.
-  * In the future, we'll likely implement some [long term support (LTS) versions like Tiki](https://tiki.org/Lifecycle).
   * We'll converge the [dependencies](https://github.com/cypht-org/cypht/blob/master/composer.json#L25)
     * Already, Bootstrap 5 was adopted, and the Markdown lib was changed.
 
 
 Related links
 * https://github.com/cypht-org/cypht/issues/982
+* Why Long Term Support (LTS) is useful: https://tiki.org/Lifecycle
