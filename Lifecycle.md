@@ -31,6 +31,7 @@ But we will not do:
 
 I (Marc Laporte) think this follows the general principles of https://semver.org/ If there are any incompatibilities, please indicate in this wiki page.
 
+While there is no pre-determined timeline for new major releases, I (Marc Laporte) expect it will happen every 8 to 16 months, because I expect we'll want to make major changes at that frequency. There is a new PHP version every year so sooner or later, we need to [bump the requirements](https://github.com/cypht-org/cypht/issues/977) and take advantage of modern PHP versions. We also have many planned innovations: while upgrades  will be easy for Cypht standalone users, there will be times where integrators (like how [Tiki integrated Cypht](https://doc.tiki.org/Cypht)) will have to adapt.
 
 Medium term:
 * Cypht is the webmail used for [Tiki Wiki CMS Groupware](https://tiki.org). Part of the Tiki community is [actively involved in Cypht development](https://unencumberedbyfacts.com/2023/06/14/cypht-rebooted/). Here is [why Tiki picked Cypht](https://doc.tiki.org/Roundcube-vs-Cypht) (Tiki had a webmail since the early days but it was buggy, lacked features and was not improving.) While Cypht remains an independent project, it is to be expected that Tiki will influence Cypht for future development. For example:
@@ -38,3 +39,7 @@ Medium term:
   * In the future, we'll likely implement some [long term support (LTS) versions like Tiki](https://tiki.org/Lifecycle).
   * We'll converge the [dependencies](https://github.com/cypht-org/cypht/blob/master/composer.json#L25)
     * Already, Bootstrap 5 was adopted, and the Markdown lib was changed.
+
+
+Related links
+* https://github.com/cypht-org/cypht/issues/982
