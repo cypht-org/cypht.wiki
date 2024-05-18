@@ -11,7 +11,8 @@ and for Outlook.com here:
 
  https://account.live.com/developers/applications/
 
-You will need to supply a "redirect URI" during this process. This should be the URL of your Cypht installation.
+You will need to supply a "redirect URI" during this process. This should be the URL of your Cypht installation followed by with ?page=home.
+For example https://example.com/?page=home
 
 ### Edit and move the oauth2.ini file
 Next you need to edit the modules/imap/oauth2.ini file, and move it to the "app_data_dir" as defined in your hm3.ini file. Enter the client id and secret you got from the first step, and make sure the redirect_uri exactly matches what you entered when setting up your app.
