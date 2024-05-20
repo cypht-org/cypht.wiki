@@ -1,3 +1,5 @@
+See also: https://github.com/cypht-org/cypht/issues/999
+
 We appreciate any and all contributions to the project from feedback to pull requests. Our code style rules are simple:
 
 - 4 space indent, no tabs (PHP + JS)
