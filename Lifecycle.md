@@ -1,7 +1,7 @@
-As of 2024-05-01, Cypht has 3 active branches:
-* Dev: Master from https://github.com/cypht-org/cypht/commits/master
-* Stable: [2.0.x](https://github.com/cypht-org/cypht/commits/2.0.x)
-* Old Stable: [1.4.x](https://github.com/cypht-org/cypht/commits/1.4.x) with Long Term Support (LTS) security fixes until 2025-05-01
+As of 2024-05-24, Cypht has 3 active branches:
+* Dev: Master from https://github.com/cypht-org/cypht/commits/master (requires PHP 8.1+)
+* Stable: [2.0.x](https://github.com/cypht-org/cypht/commits/2.0.x) (requires PHP 7.4+)
+* Old Stable: [1.4.x](https://github.com/cypht-org/cypht/commits/1.4.x) with Long Term Support (LTS) security fixes until 2025-05-01 (requires PHP 5.6+)
 
 About the process:
 * All commits start in master, and bug fixes can be backported to the Stable branch
@@ -36,6 +36,7 @@ While there is no predetermined timeline for new major releases, I (Marc Laporte
 Medium term:
 * Cypht is the webmail used for [Tiki Wiki CMS Groupware](https://tiki.org). Part of the Tiki community is [actively involved in Cypht development](https://unencumberedbyfacts.com/2023/06/14/cypht-rebooted/). Here is [why Tiki picked Cypht](https://doc.tiki.org/Roundcube-vs-Cypht) (Tiki had a webmail since the early days but it was buggy, lacked features and was not improving.) While Cypht remains an independent project, it is to be expected that Tiki will influence Cypht for future development. For example:
   * The [Cypht license has been aligned to be the same as Tiki](https://github.com/cypht-org/cypht/issues/333), to facilitate integration and code sharing. It was GPL and became LGPL.
+  * Minimum requirements for PHP are aligned with Tiki as per [this discussion](https://github.com/cypht-org/cypht/issues/977#issuecomment-2129487886)
   * We'll converge the [dependencies](https://github.com/cypht-org/cypht/blob/master/composer.json#L25)
     * Already, Bootstrap 5 was adopted, and the Markdown lib was changed.
 
