@@ -4,7 +4,7 @@ When: [2024-June-10 14H UTC](https://www.timeanddate.com/worldclock/fixedtime.ht
 
 Where: Tiki's BigBlueButton room at [https://tiki.org/live](https://tiki.org/live), so we have the recording for posterity
 
-Context: Jason Munro created Cypht (and its predecessor HastyMail). Jason contributed to Open Source webmail clients from [2002](https://unencumberedbyfacts.com/2014/01/31/imap-i-stab-at-thee/) to 2023. Jason is now on a break from the project now, and the [community has stepped up](https://unencumberedbyfacts.com/) and [released Cypht 2.0](https://github.com/cypht-org/cypht/releases/tag/v2.0.0) with 14 new contributors. So the majority of the active developers have never interacted with Jason.
+Context: Jason Munro created Cypht (and its predecessor HastyMail). Jason contributed to Open Source webmail clients from [2002](https://unencumberedbyfacts.com/2014/01/31/imap-i-stab-at-thee/) to 2023. Jason is on a break from the Cypht project now, and the [community has stepped up](https://unencumberedbyfacts.com/) and [released Cypht 2.0](https://github.com/cypht-org/cypht/releases/tag/v2.0.0) with 14 new contributors. So the majority of the active developers have never interacted with Jason.
 
 And there are some topics which new developers are wondering about such as https://github.com/cypht-org/cypht/issues/1037 and https://github.com/cypht-org/cypht/issues/602
 
