@@ -1,6 +1,6 @@
 What: Ask Me Anything (AMA) with Jason Munro (Cypht.org founder)
 
-When: 2024-June-10 14H UTC
+When: [2024-June-10 14H UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20240610T1400)
 
 Where: Tiki's BigBlueButton room, so we have the recording for posterity
 
