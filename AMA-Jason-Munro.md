@@ -1,4 +1,4 @@
-What: Ask me Anything (AMA) with Jason Munro (Cypht.org founder)
+What: Ask Me Anything (AMA) with Jason Munro (Cypht.org founder)
 
 When: 2024-June-10 14H UTC
 
