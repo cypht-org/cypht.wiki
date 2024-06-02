@@ -8,4 +8,6 @@ Context: Jason Munro created Cypht (and its predecessor HastyMail). Jason contri
 
 And there are some topics which new developers are wondering about such as https://github.com/cypht-org/cypht/issues/1037 and https://github.com/cypht-org/cypht/issues/602
 
+Here some historical context about Cypht's birth: https://unencumberedbyfacts.com/2014/10/21/the-itch-i-cant-stop-scratching/
+
 So let's all meet Jason and get his perspective!
