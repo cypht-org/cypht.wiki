@@ -1,3 +1,5 @@
+Recording: https://recordings.rna1.blindsidenetworks.com/citadelrock/d559965849921585c1849af03b7a51638700d979-1718027161872/presentation/
+
 What: Ask Me Anything (AMA) with Jason Munro (Cypht.org founder)
 
 When: [2024-June-10 14H UTC](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20240610T1400)
