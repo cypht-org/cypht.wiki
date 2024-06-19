@@ -57,3 +57,19 @@ Smoke test it:
 > docker compose up
 
 visit http://localhost
+
+
+## Updating readme in dockerhub
+
+This is for the readme shown on the overview page here: https://hub.docker.com/r/cypht/cypht
+
+Note: The readme is not tag specific. There is one readme for the whole dockerhub cypht/cypht repo. This is different then git where you can have a different readme for each branch. Plan accordingly.
+
+Make the changes needed to `docker/DOCKERHUB-README.md`
+
+Commit the changes in a PR.
+
+Release the change:
+
+> make dockerhub-push-readme
+
