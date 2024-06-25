@@ -1,7 +1,8 @@
 As of 2024-05-24, Cypht has 3 active branches:
 * Dev: Master from https://github.com/cypht-org/cypht/commits/master (requires PHP 8.1+)
 * Stable: [2.1.x](https://github.com/cypht-org/cypht/commits/2.1.x) (requires PHP 8.1+)
-* Old Stable: [1.4.x](https://github.com/cypht-org/cypht/commits/1.4.x) with Long Term Support (LTS) security fixes until 2025-05-01 (requires PHP 5.6+)
+* Old Stable: [1.4.x](https://github.com/cypht-org/cypht/commits/1.4.x) with Long Term Support (LTS) security fixes until 2025-05-01
+** Requires PHP 5.6+ and is known to work well with PHP 7.x, but there are known issues with PHP 8.2: https://github.com/cypht-org/cypht/issues/1013, so there could be also issues with PHP 8.0 and 8.1.
 
 About the process:
 * All commits start in master, and bug fixes can be backported to the Stable branch
