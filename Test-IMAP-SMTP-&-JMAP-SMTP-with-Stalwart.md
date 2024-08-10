@@ -132,3 +132,6 @@ Your message could not be delivered to the following recipients:
  
 - Forward email (To test after fix issue on send email)
 - Attachment handling (To test after fix issue on send email)
+
+## Notes
+Thank you to https://github.com/linagora/tmail-flutter/pull/2315 for inspiration for the test plan.
