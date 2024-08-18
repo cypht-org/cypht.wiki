@@ -29,7 +29,7 @@ Should we continue to use?
 
 ## Manually releasing a docker image
 
-Until docker tagging is automated, this is now you manually push a new version. In this example I am releasing v2.1.0
+Until [Docker tagging is automated](https://github.com/cypht-org/cypht/issues/1175), this is now you manually push a new version. In this example I am releasing v2.1.0
 
 Make sure your account has permissions in the dockerhub cypht org.
 
