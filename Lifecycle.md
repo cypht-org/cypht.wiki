@@ -1,6 +1,6 @@
-As of 2024-05-24, Cypht has 3 active branches:
+As of 2024-08-20, Cypht has 3 active branches:
 * Dev: Master from https://github.com/cypht-org/cypht/commits/master (requires PHP 8.1+)
-* Stable: [2.1.x](https://github.com/cypht-org/cypht/commits/2.1.x) (requires PHP 8.1+)
+* Stable: [2.x](https://github.com/cypht-org/cypht/commits/2.x) (requires PHP 8.1+)
 * Old Stable: [1.4.x](https://github.com/cypht-org/cypht/commits/1.4.x) with Long Term Support (LTS) security fixes until 2025-05-01  
   * Requires PHP 5.6 or 7.0 or 7.1 or 7.2 or 7.3 or 7.4
 
