@@ -35,3 +35,14 @@ Cypht has a few configuration options to ease integration with other PHP applica
     
     ; Don't use a browser fingerprint
     disable_fingerprint=false
+
+
+### Examples
+The Cypht community actively works towards making Cypht easier to integrate with / within systems. This makes it easier to [integrate in Tiki Wiki CMS Groupware](https://doc.tiki.org/Cypht-in-Tiki-vs-Cypht-standalone) and any other system.
+
+* [Moving to the LGPL license](https://github.com/cypht-org/cypht/issues/333)
+* [Use Composer and Packagist.org for dependencies](https://github.com/cypht-org/cypht/issues/311)
+* [Use Composer and Packagist.org to deploy Cypht itself](https://github.com/cypht-org/cypht/issues/427)
+* [Clarifying Cypht's Lifecycle, adopt LTS, and generally use SemVer](https://github.com/cypht-org/cypht/issues/982)
+* [Official Docker package](https://github.com/cypht-org/cypht-docker/issues/31)
+* [Allow the exclusion of certain JS libraries from being bundled when integrating Cypht with third-party software](https://github.com/cypht-org/cypht/pull/1301)
