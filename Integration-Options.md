@@ -47,3 +47,6 @@ The Cypht community actively works towards making Cypht easier to integrate with
 * [Official Docker package](https://github.com/cypht-org/cypht-docker/issues/31)
 * [Allow the exclusion of certain JS libraries from being bundled when integrating Cypht with third-party software](https://github.com/cypht-org/cypht/pull/1301)
 * [Allow the execution of a presave draft handler, enabling third-party software integrating with Cypht to customize how a draft is stored](https://github.com/cypht-org/cypht/pull/1247)
+* [Developer documentation](https://github.com/cypht-org/cypht-website/pull/83)
+
+
