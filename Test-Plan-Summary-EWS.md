@@ -13,31 +13,31 @@
 ### **Email & Folder Management**  
 | Feature                               | Status   | Notes                                         |
 |---------------------------------------|----------|-----------------------------------------------|
-| ✅ Sending, Receiving                 | ✔️ Works perfectly                              |
-| ✅ Folder management                  | ✔️ Includes create, delete, rename, remove, update |
-| ✅ Receiving with attachments         | ✔️ Attachments are downloadable                 |
-| ❌ Sending with attachments           | ❌ Not totally functional                              |
-| ✅ Forwarding                         | ✔️ Standard forwarding works                   |
-| ❌ Forwarding with attachments        | ❌ Not totally functional                              |
-| ❌ Forwarding as attachment           | ❌ Not totally functional                              |
-| ✅ Deleting                           | ✔️ Successful                                  |
-| ✅ Move                               | ✔️ Works as expected                           |
-| ✅ Read/Unread                        | ✔️ Functional                                  |
-| ✅ Flag/Unflag                        | ✔️ Works without issues                        |
-| ✅ Search                             | ✔️ Efficient                                   |
-| ✅ Auto-save as draft (compose page)  | ✔️ Functional                                  |
-| ❌ Archive                            | ❌ Not functional                         |
-| ✅ Snooze                             | ✔️ Works fine                         |
-| ❌ Copy                               | ❌ Not functional                         |
+|  Sending, Receiving                 | ✅ Works perfectly                              |
+|  Folder management                  | ✅ Includes create, delete, rename, remove, update |
+|  Receiving with attachments         | ✅ Attachments are downloadable                 |
+|  Sending with attachments           | ❌ Not totally functional                              |
+|  Forwarding                         | ✅ Standard forwarding works                   |
+|  Forwarding with attachments        | ❌ Not totally functional                              |
+|  Forwarding as attachment           | ❌ Not totally functional                              |
+|  Deleting                           | ✅ Successful                                  |
+|  Move                               | ✅ Works as expected                           |
+|  Read/Unread                        | ✅ Functional                                  |
+|  Flag/Unflag                        | ✅ Works without issues                        |
+|  Search                             | ✅ Efficient                                   |
+|  Auto-save as draft (compose page)  | ✅ Functional                                  |
+|  Archive                            | ❌ Not functional                         |
+|  Snooze                             | ✅ Works fine                         |
+|  Copy                               | ❌ Not functional                         |
 
 ---
 
 ### **Profile Management**  
 | Feature                    | Status | Notes                 |
 |----------------------------|--------|-----------------------|
-| ✅ Create a profile        | ✔️ Works perfectly        |
-| ✅ Update a profile        | ✔️ Functional            |
-| ✅ Delete a profile        | ✔️ Fully operational     |
+|  Create a profile        | ✅ Works perfectly        |
+|  Update a profile        | ✅ Functional            |
+|  Delete a profile        | ✅ Fully operational     |
 
 ---
 
