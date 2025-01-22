@@ -1,4 +1,4 @@
-# **IMAP/SMTP in cypht Webmail** 
+# **IMAP/SMTP** 
 
 ## **Features Tested**
 
@@ -43,7 +43,7 @@
 |  Access to Block List page | ❌ Issue: 500 Internal Server Error | PC: Windows                       | Concern: Block list page error               |
 
 
-# **JMAP/SMTP in cypht Webmail**  
+# **JMAP/SMTP**  
 
 ## **Features Tested**
 
@@ -88,7 +88,7 @@
 |  Access to Block List page | ❌ Issue: 500 Internal Server Error | PC: Windows                       | Concern: Block list page error               |
 
 
-# **EWS in Cypht Webmail - Test Plan Summary**
+# **EWS**
 
 ## **Features Tested**  
 
