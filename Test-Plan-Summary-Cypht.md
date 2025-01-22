@@ -123,12 +123,5 @@
 
 ---
 
-## **Summary of Issues**  
-- **Attachments:** Sending emails with attachments and forwarding with attachments/forwarding as an attachment are not totally functional.  
-- **Additional Features:** Archive and copy functionalities are not functional.
-
-
----
-
 ## **Notes**
 Thank you to [TMail Flutter Pull Request #2315](https://github.com/linagora/tmail-flutter/pull/2315) for inspiration for the test plan.
