@@ -32,6 +32,7 @@
 |  Mark as read              | ✅ Works as expected     | PC: Windows                       |                                               |
 |   **FORWARD EDIT AS NEW MESSAGE**             | ❌ Not totally functional | PC: Windows                       | Works, but has display issues related to HTML encoding (e.g., `&lt;`, `&gt;`) at the recipient's side.                |
 |  **FORWARD AS MESSAGE ATTACHMENT**       | ❌ Not totally functional | PC: Windows                       | Does not work properly. The message body and subject are sent, but the `.eml` file attachment fails to reach the recipient.                  |
+|  **Compose and Attach File**             | ❌ Not totally functional     | PC: Windows                       | When composing an email, attaching a file, adding a body message, and specifying a subject, the message is sent successfully but the attached file is not included in the sent email.                                              |
 |  Create folder             | ✅ Works as expected     | PC: Windows                       |                                               |
 |  Add to block list         | ✅ Functional            | PC: Windows                       |                                               |
 
