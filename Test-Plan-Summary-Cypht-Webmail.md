@@ -30,8 +30,8 @@
 |  Save draft                | ✅ Functional            | PC: Windows                       |                                               |
 |  Receive emails            | ✅ Functional            | PC: Windows                       |                                               |
 |  Mark as read              | ✅ Works as expected     | PC: Windows                       |                                               |
-|  Forward email             | ❌ Not totally functional | PC: Windows                       | There are two options for forwarding emails: **FORWARD EDIT AS NEW MESSAGE** works, but there is a problem with how the forwarded message is displayed. The forwarded email displays HTML-encoded characters (e.g., `&lt;` for `<` and `&gt;` for `>`).                |
-|  Attachment handling       | ❌ Not totally functional | PC: Windows                       | Concern: Attachment handling                  |
+|   **FORWARD EDIT AS NEW MESSAGE**             | ❌ Not totally functional | PC: Windows                       | Works, but has display issues related to HTML encoding (e.g., `&lt;`, `&gt;`) at the recipient's side.                |
+|  **FORWARD AS MESSAGE ATTACHMENT**       | ❌ Not totally functional | PC: Windows                       | Does not work properly. The message body and subject are sent, but the `.eml` file attachment fails to reach the recipient.                  |
 |  Create folder             | ✅ Works as expected     | PC: Windows                       |                                               |
 |  Add to block list         | ✅ Functional            | PC: Windows                       |                                               |
 
