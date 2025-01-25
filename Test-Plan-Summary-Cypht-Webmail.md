@@ -115,7 +115,7 @@
 |  Flag/Unflag                        | ✅ Works without issues                        | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  Search                             | ✅ Efficient                                   | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  Auto-save as draft (compose page)  | ✅ Functional                                  | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Archive                            | ❌ Not functional                         | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
+|  **Archive**                            | ❌ Not functional                         | Browser: Brave <br> OS: Debian, Ubuntu | **Manage Folders and Archive** Set an archive folder for your EWS account, then go to the mail list and select a message. In the headers section, click on **Archive**. This results in the following alerts: **All the items should be from the primary mailbox. Cannot archive items belonging to different mailboxes.** and **An error occurred trying to archive some messages!**                                              |
 |  Snooze                             | ✅ Works fine                         | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  Copy                               | ❌ Not functional                         | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 
