@@ -46,7 +46,8 @@
 ### **Block List**
 | Feature                    | Status   | Testing Environment             | Notes                                         |
 |----------------------------|----------|---------------------------------|-----------------------------------------------|
-|  Access to Block List page | ❌ Issue: 500 Internal Server Error | PC: Windows                       | Concern: Block list page error               |
+|  **Access Block List Page**  | ❌ Not totally functional | PC: Windows                       | In **Settings -> General**, enable the Sieve filter. Navigate to the **Block List** under the **Settings** tab in the sidebar menu. This results in an error: **Request failed with status: 500**.               |
+|  **Access Block List Page**  | ✅ Functional | PC: Ubuntu, Server: Debian                     |                |
 
 
 # **JMAP/SMTP**  
