@@ -105,7 +105,7 @@
 |  Sending, Receiving                 | ✅ Works perfectly                              | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  Folder management                  | ✅ Includes create, delete, rename, remove, update | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  Receiving with attachments         | ✅ Attachments are downloadable                 | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Sending with attachments           | ❌ Not totally functional                              | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
+|  **Compose and Attach File**           | ❌ Not totally functional                              | Browser: Brave <br> OS: Debian, Ubuntu | When composing an email with a file attachment, a message body, and a subject, the email sends successfully, but the file attachment is not included in the sent email.                                              |
 |  Forwarding                         | ✅ Standard forwarding works                   | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  Forwarding with attachments        | ❌ Not totally functional                              | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  Forwarding as attachment           | ❌ Not totally functional                              | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
