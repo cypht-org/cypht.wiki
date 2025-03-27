@@ -30,7 +30,7 @@ Join us as we shape the future of email, one conversation at a time! Stay tuned 
 - **November 28, 2025**: [Check local time](https://timee.io/20251128T1400?tl=Cypht%20Monthly%20Community%20Meeting)  
 ### 📅 Meeting Link
 
-Join the meeting via our **online conference platform** ([Jitsi](https://jitsi.coeus.ca/cypht-community-meeting)).
+Join the meeting via our **online conference platform** ([Cypht Monthly Community Meeting](https://meet.evoludata.com/rooms/5ih-sxu-osg-dvg/join)).
 ## 🗣️ Topics of Discussion
 
 1. 🔄 **Project Updates and Upcoming Features**  
