@@ -1,7 +1,7 @@
 # **Issue [#1031](https://github.com/cypht-org/cypht/issues/1031)**
 
 ## **Tested on**  
-**Date:** 2025-01-28  
+**Date:** 2025-04-05  
 
 # **IMAP/SMTP** 
 
@@ -107,16 +107,16 @@
 |  Receiving with attachments         | ✅ Attachments are downloadable                 | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  **Compose and Attach File**           | ❌ Not totally functional                              | Browser: Brave <br> OS: Debian, Ubuntu | When composing an email with a file attachment, a message body, and a subject, the email sends successfully, but the file attachment is not included in the sent email.                                              |
 |  Forwarding                         | ✅ Standard forwarding works                   | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Forwarding with attachments **FORWARD EDIT AS NEW MESSAGE**        | ❌ Not totally functional                              | Browser: Brave <br> OS: Debian, Ubuntu | Works, but the attached file does not reach the recipient's email                                              |
+|  Forwarding with attachments **FORWARD EDIT AS NEW MESSAGE**        | ✅ Functional somehow                             | Browser: Brave <br> OS: Debian, Ubuntu | Works, but if there is an attached file added, It does not reach the recipient's email                                              |
 |  Forwarding as attachment **FORWARD AS MESSAGE ATTACHMENT**          | ❌ Not totally functional                              | Browser: Brave <br> OS: Debian, Ubuntu | The message body and subject are sent successfully; however, the .eml file attachment does not reach the recipient.                                              |
 |  Deleting                           | ✅ Successful                                  | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Move                               | ✅ Works as expected                           | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
+|  Move                               | ❌ Not totally functional                          | Browser: Brave <br> OS: Debian, Ubuntu |  Opening the desired message to move, click on move link... select the destination folder does not move                                             |
 |  Read/Unread                        | ✅ Functional                                  | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  Flag/Unflag                        | ✅ Works without issues                        | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  Search                             | ✅ Efficient                                   | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  Auto-save as draft (compose page)  | ✅ Functional                                  | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 |  Archive                            | ✅ Functional                         | Browser: Brave <br> OS: Debian, Ubuntu |                                              |
-|  Snooze                             | ✅ Works fine                         | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
+|  Snooze                             | ✅ Works somehow fine                         | Browser: Brave <br> OS: Debian, Ubuntu |But pick a date function needs to be reviewed as not working                                               |
 |  Copy                               | ✅ Works fine                         | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
 
 ---
