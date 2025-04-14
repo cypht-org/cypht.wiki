@@ -1,7 +1,7 @@
 # **Issue [#1031](https://github.com/cypht-org/cypht/issues/1031)**
 
 ## **Tested on**  
-**Date:** 2025-04-07  
+**Date:** 2025-04-14  
 
 # **IMAP/SMTP** 
 
@@ -19,9 +19,9 @@
 ### **Folders**
 | Feature                    | Status   | Testing Environment             | Notes                                         |
 |----------------------------|----------|---------------------------------|-----------------------------------------------|
-|  Create folder             | ✅ Works perfectly        | PC: Windows                       |                                               |
-|  Rename folder             | ✅ Functional            | PC: Windows                       |                                               |
-|  Delete folder             | ✅ Fully operational     | PC: Windows                       |                                               |
+|  Create folder             | ❌ Not totally functional        | PC: Windows, Ubuntu, Debian                       |Creating a folder and its subfolder works, but creating a subfolder within that subfolder fails.                                               |
+|  Rename folder             | ❌ Not totally functional           | PC: Windows, Ubuntu, Debian                       |Renaming a folder with subfolders appears to succeed but breaks the hierarchy—the renamed folder becomes a new standalone folder, losing its original subfolder structure.
+|  Delete folder             | ❌ Not totally functional           | PC: Windows, Ubuntu, Debian                       |Deleting a folder containing a subfolder does not work
 
 ### **Emails**
 | Feature                    | Status   | Testing Environment             | Notes                                         |
@@ -30,10 +30,9 @@
 |  Save draft                | ✅ Functional            | PC: Windows                       |                                               |
 |  Receive emails            | ✅ Functional            | PC: Windows                       |                                               |
 |  Mark as read              | ✅ Works as expected     | PC: Windows                       |                                               |
-|   **FORWARD EDIT AS NEW MESSAGE**             | ❌ Not totally functional | PC: Windows                       | Works, but has display issues related to HTML encoding (e.g., `&lt;`, `&gt;`) at the recipient's side.                |
-|  **FORWARD AS MESSAGE ATTACHMENT**       | ❌ Not totally functional | PC: Windows                       | Does not work properly. The message body and subject are sent, but the `.eml` file attachment fails to reach the recipient.                  |
-|  **Compose and Attach File**             | ❌ Not totally functional     | PC: Windows                       | When composing an email, attaching a file, adding a body message, and specifying a subject, the message is sent successfully but the attached file is not included in the sent email.                                              |
-|  Create folder             | ✅ Works as expected     | PC: Windows                       |                                               |
+|   **FORWARD EDIT AS NEW MESSAGE**             | ✅ Works as expected | PC: Windows, Ubuntu, Debian                       | Works, but if **there is an attached file added, make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`                 |
+|  **FORWARD AS MESSAGE ATTACHMENT**       | ✅ Works as expected | PC: Windows, Ubuntu, Debian                       |**Make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`.                  |
+|  **Compose and Attach File**             |✅ Works as expected     | PC: Windows, Ubuntu, Debian                      |**Make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`.                                              |
 |  Add to block list         | ✅ Functional            | PC: Windows                       |                                               |
 
 ### **Quota**
