@@ -1,7 +1,7 @@
 # **Issue [#1031](https://github.com/cypht-org/cypht/issues/1031)**
 
 ## **Tested on**  
-**Date:** 2025-04-14  
+**Date:** 2025-04-17 
 
 # **IMAP/SMTP** 
 
@@ -20,7 +20,7 @@
 | Feature                    | Status   | Testing Environment             | Notes                                         |
 |----------------------------|----------|---------------------------------|-----------------------------------------------|
 |  Create folder             | ❌ Not totally functional        | PC: Windows, Ubuntu, Debian                       |Creating a folder and its subfolder works, but creating a subfolder within that subfolder fails.                                               |
-|  Rename folder             | ❌ Not totally functional           | PC: Windows, Ubuntu, Debian                       |Renaming a folder with subfolders appears to succeed but breaks the hierarchy—the renamed folder becomes a new standalone folder, losing its original subfolder structure.
+|  Rename folder             | ✅ Functional         | PC: Windows, Ubuntu, Debian                       |
 |  Delete folder             | ❌ Not totally functional           | PC: Windows, Ubuntu, Debian                       |Deleting a folder containing a subfolder does not work
 
 ### **Emails**
