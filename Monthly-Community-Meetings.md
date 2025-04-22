@@ -50,7 +50,7 @@ Join the meeting via our **online conference platform** ([Cypht Monthly Communit
 ## 📋 Guidelines
 
 - **Time Zones**: To eliminate any confusion caused by Daylight Saving Time (DST) changes, all meeting times are listed in UTC.
-- **Recordings**: If you're unable to attend due to time zone differences, don’t worry! We’ll record the sessions and share them. You can find the recordings at [Cypht Monthly Meetings Videos](https://videos.evoludata.com/c/cypht_monthly_meetings/videos).
+- **Recordings**: If you're unable to attend due to time zone differences, don’t worry! We’ll record the sessions and share them. You can find the recordings at [Cypht Monthly Meetings Videos](https://meet.evoludata.com/rooms/5ih-sxu-osg-dvg) Recordings Tab.
 ## 📚 A Few Resources to Get You Started:
 
 - 🌐 [Cypht Website](https://www.cypht.org/): Find instructions, download links, documentation, and tutorial videos.
