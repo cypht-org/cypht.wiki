@@ -1,7 +1,7 @@
 # **Issue [#1031](https://github.com/cypht-org/cypht/issues/1031)**
 
 ## **Tested on**  
-**Date:** 2025-04-17 
+**Date:** 2025-04-24 
 
 # **IMAP/SMTP** 
 
@@ -33,7 +33,8 @@
 |   **FORWARD EDIT AS NEW MESSAGE**             | ✅ Works as expected | PC: Windows, Ubuntu, Debian                       | Works, but if **there is an attached file added, make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`                 |
 |  **FORWARD AS MESSAGE ATTACHMENT**       | ✅ Works as expected | PC: Windows, Ubuntu, Debian                       |**Make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`.                  |
 |  **Compose and Attach File**             |✅ Works as expected     | PC: Windows, Ubuntu, Debian                      |**Make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`.                                              |
-|  Add to block list         | ✅ Functional            | PC: Windows                       |                                               |
+|  Add to block list(Block sender)         |  ❌ Not totally functional            | PC: Windows                       |  For email server that supports *Sieve*, opening a message, in the headers section try to click "Block Sender"                                           |
+|  Screen email (Dislike email)     | ❌ Not totally functional            | PC: Windows                       |  |
 
 ### **Quota**
 | Feature                    | Status   | Testing Environment             | Notes                                         |
