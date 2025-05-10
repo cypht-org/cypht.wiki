@@ -1,7 +1,7 @@
 # **Issue [#1031](https://github.com/cypht-org/cypht/issues/1031)**
 
 ## **Tested on**  
-**Date:** 2025-04-24 
+**Date:** 2025-05-10
 
 # **IMAP/SMTP** 
 
@@ -102,22 +102,22 @@
 ### **Email & Folder Management**  
 | Feature                               | Status   | Testing Environment             | Notes                                         |
 |---------------------------------------|----------|---------------------------------|-----------------------------------------------|
-|  Sending, Receiving                 | ✅ Works perfectly                              | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Folder management                  | ✅ Includes create, delete, rename, remove, update | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Receiving with attachments         | ✅ Attachments are downloadable                 | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  **Compose and Attach File**           | ✅ Works perfectly                              | Browser: Brave <br> OS: Debian, Ubuntu | **Make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`.                                              |
-|  Forwarding                         | ✅ Standard forwarding works                   | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Forwarding with attachments **FORWARD EDIT AS NEW MESSAGE**        | ✅ Functional                             | Browser: Brave <br> OS: Debian, Ubuntu | Works, but if **there is an attached file added, make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`                                              |
-|  Forwarding as attachment **FORWARD AS MESSAGE ATTACHMENT**          | ✅ Works perfectly                              | Browser: Brave <br> OS: Debian, Ubuntu | **Make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`.                                              |
-|  Deleting                           | ✅ Successful                                  | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Move                               | ❌ Not totally functional                          | Browser: Brave <br> OS: Debian, Ubuntu |  Opening the desired message to move, click on move link... select the destination folder does not move                                             |
-|  Read/Unread                        | ✅ Functional                                  | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Flag/Unflag                        | ✅ Works without issues                        | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Search                             | ✅ Efficient                                   | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Auto-save as draft (compose page)  | ✅ Functional                                  | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
-|  Archive                            | ✅ Functional                         | Browser: Brave <br> OS: Debian, Ubuntu |                                              |
-|  Snooze                             | ✅ Works somehow fine                         | Browser: Brave <br> OS: Debian, Ubuntu |But pick a date function needs to be reviewed as not working                                               |
-|  Copy                               | ✅ Works fine                         | Browser: Brave <br> OS: Debian, Ubuntu |                                               |
+|  Sending, Receiving messages                | ✅ Works perfectly                              | Browser: Brave <br> OS: Debian, Ubuntu |   $${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)                                            |
+|  Folder management                  | ✅ Includes create, delete, rename | Browser: Brave <br> OS: Debian, Ubuntu | $${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)                                              |
+|  Receiving with attachments         | ✅ Attachments are downloadable                 | Browser: Brave <br> OS: Debian, Ubuntu |  $${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)                                             |
+|  **Compose and Attach File**           | ✅ Works perfectly                              | Browser: Brave <br> OS: Debian, Ubuntu |$${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta) **Make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`.                                              |
+|  Forwarding                         | ✅ Standard forwarding works                   | Browser: Brave <br> OS: Debian, Ubuntu |  $${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)                                             |
+|  Forwarding with attachments **FORWARD EDIT AS NEW MESSAGE**        | ✅ Functional                             | Browser: Brave <br> OS: Debian, Ubuntu |$${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta) Works, but if **there is an attached file added, make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`                                              |
+|  Forwarding as attachment **FORWARD AS MESSAGE ATTACHMENT**          | ✅ Works perfectly                              | Browser: Brave <br> OS: Debian, Ubuntu |$${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta) **Make sure to change the ownership of attachments folder to www-data user recursively:** `sudo chown -R www-data /pathToAttachmentsFolder/`.                                              |
+|  Deleting messages                       | ✅ Successful                                  | Browser: Brave <br> OS: Debian, Ubuntu |  $${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)                                             |
+|  Move                               | ❌ Not totally functional                          | Browser: Brave <br> OS: Debian, Ubuntu |$${\color{red}Does \space not \space work}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)  Opening the desired message to move, click on move link... select the destination folder does not move                                             |
+|  Read/Unread                        | ✅ Functional                                  | Browser: Brave <br> OS: Debian, Ubuntu | $${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)                                              |
+|  Flag/Unflag                        | ✅ Works without issues                        | Browser: Brave <br> OS: Debian, Ubuntu | $${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)                                              |
+|  Search                             | ✅ Efficient                                   | Browser: Brave <br> OS: Debian, Ubuntu |$${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)                                               |
+|  Auto-save as draft (compose page)  | ✅ Functional                                  | Browser: Brave <br> OS: Debian, Ubuntu | $${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)                                              |
+|  Archive                            | ✅ Functional                         | Browser: Brave <br> OS: Debian, Ubuntu |$${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)                                              |
+|  Snooze                             | ✅ Works somehow fine                         | Browser: Brave <br> OS: Debian, Ubuntu |$${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta) But pick a date function needs to be reviewed as not working                                               |
+|  Copy                               | ✅ Works fine                         | Browser: Brave <br> OS: Debian, Ubuntu |  $${\color{green}Works}$$ with [garethp/php-ews#v0.11.0-beta](https://packagist.org/packages/garethp/php-ews#v0.11.0-beta)                                             |
 
 ---
 
