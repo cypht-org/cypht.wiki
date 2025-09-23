@@ -1,7 +1,7 @@
-As of 2024-08-20, Cypht has 3 active branches:
+As of 2025-09-23, Cypht has 2 active branches:
 * Dev: Master from https://github.com/cypht-org/cypht/commits/master (requires PHP 8.1+)
 * Stable: [2.x](https://github.com/cypht-org/cypht/commits/2.x) (requires PHP 8.1+)
-* Old Stable: [1.4.x](https://github.com/cypht-org/cypht/commits/1.4.x) with Long Term Support (LTS) security fixes until 2025-05-01  
+* ~~Old Stable: [1.4.x](https://github.com/cypht-org/cypht/commits/1.4.x) with Long Term Support (LTS) security fixes until 2025-05-01.~~ Cypht 1.4.x has in general reached end of life. However, it is used as part of [Tiki 24.x LTS](https://doc.tiki.org/Cypht) and thus, for features that affect Tiki, it will receive security fixes via the Tiki community until 2026-01-01.
   * Requires PHP 5.6 or 7.0 or 7.1 or 7.2 or 7.3 or 7.4
 
 About the process:
