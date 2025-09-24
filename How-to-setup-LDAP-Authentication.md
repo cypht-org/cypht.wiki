@@ -120,7 +120,8 @@ Following the same core principles as the manual installation, we will be config
 Consider using this `docker-compose.yaml` example file content : 
 
 ```
-version: '3.8'
+# this is a demo of using the production cypht image
+
 services:
   db:
     image: mariadb:10
@@ -134,7 +135,7 @@ services:
       - MYSQL_USER=cypht
       - MYSQL_PASSWORD=cypht_password
     healthcheck:
-      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-ucypht", "-pcypht_password"]
       interval: 10s
       timeout: 5s
       retries: 5
@@ -151,15 +152,16 @@ services:
       - DB_DRIVER=mysql
       - DB_HOST=db
       - DB_NAME=cypht
+      - AUTH_TYPE=LDAP
       - DB_USER=cypht
       - DB_PASS=cypht_password
       - SESSION_TYPE=LDAP
       - USER_CONFIG_TYPE=DB
       - LDAP_AUTH_PORT=389
-      - LDAP_AUTH_SERVER=ldap.example.com
+      - LDAP_AUTH_SERVER=ldap.example.uk
       - LDAP_AUTH_TLS=
       - LDAP_AUTH_BASE_DN=ou=Departments,dc=example,dc=com
-      - LDAP_UID_ATTR=uid
+      - LDAP_AUTH_UID_ATTR=uid
     volumes:
       - ./data/log/nginx:/var/log/nginx
       - ./data/log/php:/var/log/php
