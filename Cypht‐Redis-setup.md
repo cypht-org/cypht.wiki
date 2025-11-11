@@ -1,5 +1,7 @@
 # Cypht-Redis: Local data cache to improve performance
 
+**Related issue:** https://github.com/cypht-org/cypht/issues/1556
+
 ## Overview
 
 Cypht supports Redis as a caching backend to significantly improve performance for IMAP folder browsing and session management. This integration reduces database load and speeds up frequently accessed data operations.
