@@ -32,17 +32,6 @@ Join us as we shape the future of email, one conversation at a time! Stay tuned 
 
 <details>
 <summary>Passed Events</summary>
-- **January 31, 2025**: [Check local time](https://timee.io/20250131T1400?tl=Cypht%20Monthly%20Community%20Meeting) _(Postponed to February)_
-- **February 28, 2025**: [Check local time](https://timee.io/20250228T1400?tl=Cypht%20Monthly%20Community%20Meeting)  
-- **March 28, 2025**: [Check local time](https://timee.io/20250328T1400?tl=Cypht%20Monthly%20Community%20Meeting)  
-- **April 25, 2025**: [Check local time](https://timee.io/20250425T1400?tl=Cypht%20Monthly%20Community%20Meeting)  
-- **May 30, 2025**: [Check local time](https://timee.io/20250530T1400?tl=Cypht%20Monthly%20Community%20Meeting)  
-- **June 27, 2025**: [Check local time](https://timee.io/20250627T1400?tl=Cypht%20Monthly%20Community%20Meeting)  
-- **July 25, 2025**: [Check local time](https://timee.io/20250725T1400?tl=Cypht%20Monthly%20Community%20Meeting)  
-- **August 29, 2025**: [Check local time](https://timee.io/20250829T1400?tl=Cypht%20Monthly%20Community%20Meeting)  
-- **September 26, 2025**: [Check local time](https://timee.io/20250926T1400?tl=Cypht%20Monthly%20Community%20Meeting)  
-- **October 31, 2025**: [Check local time](https://timee.io/20251031T1400?tl=Cypht%20Monthly%20Community%20Meeting)  
-- **November 28, 2025**: [Check local time](https://timee.io/20251128T1400?tl=Cypht%20Monthly%20Community%20Meeting)  
 
 You can find the recordings at [Cypht Monthly Meetings Videos](https://videos.evoludata.com/c/cypht_monthly_meetings/videos).
 </details>
