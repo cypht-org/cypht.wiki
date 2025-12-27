@@ -57,8 +57,8 @@ Last update: 2025-12-27
 | 45  | Reply All with all recipients in Bcc (me as last) | To: -<br>CC: -<br>Bcc: christian@example.com <br>bob@example.com<br>alfred@example.com(me)<br>From: alice@example.com | Reply All | To: - | ✅ Working (action disabled) |
 | 46  | Basic Forward (EDIT AS NEW MESSAGE) | To: alfred@example.com(me)<br>From: alice@example.com | Forward | To: - | ✅ Working |
 | 47  | Forward(EDIT AS NEW MESSAGE) with others in To and me as first recipient | To: alfred@example.com(me), bob@example.com, lucas@example.com<br>From: alice@example.com | Forward | To: - | ✅ Working |
-| 48  | Forward(EDIT AS NEW MESSAGE) with others in To and me as middle recipient | To: alfred@example.com(me), bob@example.com, lucas@example.com<br>From: alice@example.com | Forward | To: - | ✅ Working |
-| 49  | Forward(EDIT AS NEW MESSAGE) with others in To and me as last recipient | To: alfred@example.com(me), bob@example.com, lucas@example.com<br>From: alice@example.com | Forward | To: - | ✅ Working |
+| 48  | Forward(EDIT AS NEW MESSAGE) with others in To and me as middle recipient | To:  bob@example.com, alfred@example.com(me), lucas@example.com<br>From: alice@example.com | Forward | To: - | ✅ Working |
+| 49  | Forward(EDIT AS NEW MESSAGE) with others in To and me as last recipient | To: bob@example.com, lucas@example.com, alfred@example.com(me) <br>From: alice@example.com | Forward | To: - | ✅ Working |
 | 50  | Forward(EDIT AS NEW MESSAGE) with me as first recipient in To and others in CC | To: alfred@example.com(me), lucas@example.com, bob@example.com<br>CC: bob@example.com<br>From: alice@example.com | Forward | To: - | ✅ Working |
 | 51  | Forward(EDIT AS NEW MESSAGE) with me as middle recipient in To and others in CC | To: lucas@example.com, alfred@example.com(me), bob@example.com<br>CC: bob@example.com<br>From: alice@example.com | Forward | To: - | ✅ Working |
 | 52  | Forward(EDIT AS NEW MESSAGE) with me as last recipient in To and others in CC | To: lucas@example.com, bob@example.com, alfred@example.com(me)<br>CC: bob@example.com<br>From: alice@example.com | Forward | To: - | ✅ Working |
