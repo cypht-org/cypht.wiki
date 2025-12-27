@@ -5,7 +5,7 @@
 
 ## Tested on 
 Created on: 2025-04-08
-Last update: 2025-07-02
+Last update: 2025-12-27
 
 ## Summary
 | #  | Scenario | Original Email Fields | Action | Resulting To/CC/BCC Fields | State |
