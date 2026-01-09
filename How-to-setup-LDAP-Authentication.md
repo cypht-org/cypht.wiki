@@ -17,7 +17,7 @@ This documentation covers two methods for setting up Cypht with LDAP authenticat
 
 ## Manual Installation (Code/Tarball)
 
-This section details the process of configuring LDAP authentication for a manual installation of Cypht. It is assumed that you have already successfully installed Cypht on your web server by following the official Cypht Installation Guide. This includes steps such as downloading the source code, setting appropriate file permissions, and configuring your web server (Apache, Nginx, etc.) to serve the application.
+This section details the process of configuring LDAP authentication for a manual installation of Cypht. It is assumed that you have already successfully installed Cypht on your web server by following the official Cypht Installation Guide [https://www.cypht.org/install/](https://www.cypht.org/install/). This includes steps such as downloading the source code, setting appropriate file permissions, and configuring your web server (Apache, Nginx, etc.) to serve the application.
 
 The installation guide provides the essential foundation. We will now focus exclusively on the LDAP-specific configuration steps that must be performed on top of that working base installation. This involves modifying configuration files to point to your LDAP server and tailoring the authentication settings to match your directory service's schema.
 
