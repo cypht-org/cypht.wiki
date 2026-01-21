@@ -98,6 +98,13 @@ master ──●──●──●──●──●──●──●───�
 ```
 [REF Strategy](https://github.com/cypht-org/cypht/pull/1182#issuecomment-2304816283)
 
+### 1.8 Pre-release Check
+
+Before creating any release (minor or maintenance), make sure to **update Version Number**. Set the correct upcoming version in [lib/version.php](https://github.com/cypht-org/cypht/blob/master/lib/version.php). This file controls the upgrade notification system and must reflect the version being released.
+
+**Important**: The version in [lib/version.php](https://github.com/cypht-org/cypht/blob/master/lib/version.php) must be updated before creating the Git tag, otherwise users will receive incorrect upgrade notifications pointing to the wrong version.
+
+
 ## 2. Cypht 1.4.x
 
 Steps for 1.4.x:
