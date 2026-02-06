@@ -170,6 +170,21 @@ Release the change:
 
 > make dockerhub-push-readme
 
+## Checking that YunoHost works
+
+After tagging a new release on GitHub, the yunohost-bot (https://github.com/yunohost-bot) automatically creates a pull request to update the Cypht package in the [YunoHost Apps Cypht repository](https://github.com/YunoHost-Apps/cypht_ynh).
+
+Wait for the PR creation: The bot typically takes 1 or 2 days after the release to create the pull request. You can monitor for new PRs on the [cypht_ynh pull requests page](https://github.com/YunoHost-Apps/cypht_ynh/pulls).
+
+Wait for merging: Once the PR is created, it may be reviewed and merged by the YunoHost app maintainer. This can take additional time depending on their availability.
+
+Once the pull request is merged and the package is updated in the YunoHost catalog:
+- Navigate to your YunoHost admin panel → Updates : to update the applications
+- Verify that the new Cypht version appears in the application list.
+- Upgrade Cypht on a test instance first, if available.
+ 
+Proceed with the tests to make sure everything is working well.
+
 ## Contribution Summary
 
 if you need to summarize the key contributions and changes made between the releases in the Cypht repository, please visit: 
