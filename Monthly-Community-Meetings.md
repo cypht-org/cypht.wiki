@@ -18,7 +18,7 @@ Join us as we shape the future of email, one conversation at a time! Stay tuned 
 **Save these dates**:
 
 - **January 30, 2026**: [Check local time](https://timee.io/20260130T1400?tl=Cypht%20Monthly%20Community%20Meeting)
-- **February 13, 2026**: [Check local time](https://timee.io/20260213T1400?tl=Cypht%20Monthly%20Community%20Meeting)
+- **February 20, 2026**: [Check local time](https://timee.io/20260213T1400?tl=Cypht%20Monthly%20Community%20Meeting)
 - **March 13, 2026**: [Check local time](https://timee.io/20260313T1400?tl=Cypht%20Monthly%20Community%20Meeting)
 - **April 10, 2026**: [Check local time](https://timee.io/20260410T1400?tl=Cypht%20Monthly%20Community%20Meeting)
 - **May 8, 2026**: [Check local time](https://timee.io/20260508T1400?tl=Cypht%20Monthly%20Community%20Meeting)
