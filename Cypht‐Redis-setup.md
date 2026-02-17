@@ -83,7 +83,7 @@ Using TCP/IP (Default) you don't need to provide a socket, only redis port is ne
 - REDIS_SOCKET=
 ```
 
-** Session management**
+**Session management**
 
 For session management with redis, you need to change session type to redis: 
 
