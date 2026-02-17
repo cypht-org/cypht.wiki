@@ -142,9 +142,7 @@ services:
     image: redis:7-alpine
     ports:
       - "6379:6379"
-    volumes:
-      - ./data/redis:/data
-    command: redis-server --appendonly yes --requirepass ${REDIS_PASS:-}
+    command: redis-server --requirepass ${REDIS_PASS:-} --save "" --appendonly no
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
       interval: 10s
