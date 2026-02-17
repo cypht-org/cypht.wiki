@@ -151,7 +151,7 @@ services:
     restart: unless-stopped
 
   cypht:
-    image: cypht/cypht:2.4.2
+    image: cypht/cypht:2.6.0
     depends_on:
       db:
         condition: service_healthy
