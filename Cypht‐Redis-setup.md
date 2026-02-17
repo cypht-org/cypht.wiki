@@ -175,7 +175,7 @@ services:
       - REDIS_SERVER=redis
       - REDIS_PORT=6379
       - REDIS_INDEX=1
-      - REDIS_PASS=${REDIS_PASSWORD:-}
+      - REDIS_PASS=
       - REDIS_SOCKET=
     volumes:
       - ./data/log/nginx:/var/log/nginx
