@@ -6,7 +6,7 @@ Here are steps to follow:
 
 If the import is successful, you’ll receive a message like: **_Server yourServerName imported successfully_**.
 
-> **Note: You can use a sample server accounts file as a template. Download it here:** [server_accounts_sample.csv](https://github.com/cypht-org/cypht/blob/master/modules/nux/assets/data/server_accounts_sample.csv) **and fill in your servers accounts information**.
+> **Note: You can use a sample server accounts file as a template. Download it here:** [server_accounts_sample.csv](https://github.com/cypht-org/cypht/blob/master/assets/data/server_accounts_sample.csv) **and fill in your servers accounts information**.
 
 Enjoy configuring your accounts with Cypht/Tiki Webmail! 😊
 
