@@ -196,3 +196,4 @@ composer show monolog/monolog
 - [Monolog documentation](https://github.com/Seldaek/monolog)
 - [PSR-3 Logger Interface](https://www.php-fig.org/psr/psr-3/)
 - [GitHub issue #1027 — Improve error and message logging](https://github.com/cypht-org/cypht/issues/1027)
+- [Pull Request](https://github.com/cypht-org/cypht/pull/1891)
