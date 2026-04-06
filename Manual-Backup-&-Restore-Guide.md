@@ -35,8 +35,7 @@ This guide covers what to back up, how to back it up, and how to safely restore 
     - [Step 4 — Restore your `.env`](#step-4--restore-your-env)
     - [Step 5 — Install/update Composer dependencies](#step-5--installupdate-composer-dependencies)
     - [Step 6 — Run database migrations](#step-6--run-database-migrations)
-    - [Step 7 — Fix permissions](#step-7--fix-permissions)
-    - [Step 8 — Test](#step-8--test)
+    - [Step 7 — Test](#step-8--test)
   - [6. Quick-Reference Checklist](#6-quick-reference-checklist)
     - [Same-server upgrade checklist](#same-server-upgrade-checklist)
     - [Migration / full backup checklist](#migration--full-backup-checklist)
@@ -339,7 +338,6 @@ Log in and verify that your accounts, settings, and preferences are intact.
 - [ ] `.env` restored
 - [ ] `composer install` run
 - [ ] `php scripts/setup_database.php` run
-- [ ] Permissions corrected
 - [ ] Login and functionality tested
 
 ### Migration / full backup checklist
@@ -354,5 +352,4 @@ Log in and verify that your accounts, settings, and preferences are intact.
 - [ ] `USER_SETTINGS_DIR` and `ATTACHMENT_DIR` restored
 - [ ] `composer install` run
 - [ ] `php scripts/setup_database.php` run
-- [ ] Permissions corrected
 - [ ] Login and functionality tested
