@@ -1,4 +1,4 @@
-# Cypht — Manual Backup & Restore Guide
+# Manual Backup & Restore Guide
 
 This guide covers what to back up, how to back it up, and how to safely restore or migrate a Cypht installation. Automated backup strategies will be covered in a separate guide.
 
