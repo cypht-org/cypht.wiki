@@ -1,4 +1,4 @@
-# Cypht — Official Descriptions
+# Cypht Official Descriptions
 
 > Use these official descriptions whenever representing Cypht: websites, package
 > registries, social-media profiles, app directories, press releases,
