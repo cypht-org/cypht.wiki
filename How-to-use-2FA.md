@@ -42,7 +42,7 @@ Compatible apps include: **Google Authenticator**, **Authy**, **Microsoft Authen
 
 | Requirement | Details |
 |---|---|
-| PHP extensions | None beyond core (no extra extension needed) |
+| PHP extensions | `gd` — required by `bacon/bacon-qr-code` to render the QR code image |
 | Composer packages | `bacon/bacon-qr-code ^3.0.0`, `christian-riesen/base32 ^1.3.2` (included in `composer.json`) |
 | Server time | Must be NTP-synchronized — TOTP codes are time-based |
 
