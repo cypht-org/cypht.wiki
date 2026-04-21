@@ -12,7 +12,7 @@ Join us as we shape the future of email, one conversation at a time! Stay tuned 
 
 **Please note:** While the meeting time in UTC remains constant, your local time may vary due to daylight saving time (DST) adjustments.
 ### 🗓️ Cypht Monthly Community Meeting Schedule 
-- **Date:** Every Last Friday of Each Month  
+- **Date:** Every second Friday of Each Month  
 - **Time:** 🕑 14:00 UTC 
  
 **Save these dates**:
