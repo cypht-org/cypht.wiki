@@ -2,14 +2,14 @@
 
 ## Environment
 
-| Field              | Value |
-|--------------------|-------|
-| **Cypht version**  |       |
-| **PHP version**    |       |
-| **Mail server**    |       |
-| **OS (tester)**    |       |
-| **Browser**        |       |
-| **Date**           |       |
+| Field              | Value              |
+|--------------------|--------------------|
+| **Cypht version**  |   master branch    |
+| **PHP version**    |   8.4              |
+| **Mail server**    |   -                |
+| **OS (tester)**    |   Debian           |
+| **Browser**        |   Brave            |
+| **Date**           |   -                |
 
 ## Status Legend
 
