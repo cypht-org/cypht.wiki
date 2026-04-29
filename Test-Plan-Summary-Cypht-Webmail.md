@@ -5,11 +5,11 @@
 | Field              | Value              |
 |--------------------|--------------------|
 | **Cypht version**  |   master branch    |
-| **PHP version**    |   8.4              |
+| **PHP version**    |   8.2              |
 | **Mail server**    |   -                |
 | **OS (tester)**    |   Debian           |
 | **Browser**        |   Brave            |
-| **Date**           |   -                |
+| **Date**           |   29-04-2026       |
 
 ## Status Legend
 
@@ -50,28 +50,28 @@
 
 | Feature                         | Status | Severity | Environment | Notes |
 |---------------------------------|--------|----------|-------------|-------|
-| Add IMAP_AUTH server in `.env` | ⬜     | Critical |             |       |
-| Add IMAP server from Settings| ⬜     | Critical |             |       |
-| Add SMTP server                 | ⬜     | Critical |             |       |
-| Remove IMAP server              | ⬜     | Major    |             |       |
-| Remove SMTP server              | ⬜     | Major    |             |       |
+| Add IMAP_AUTH server in `.env`  | ✅     | Critical |             |       |
+| Add IMAP server from Settings   | ✅     | Critical |             |       |
+| Add SMTP server                 | ✅     | Critical |             |       |
+| Remove IMAP server              | ✅     | Major    |             |       |
+| Remove SMTP server              | ✅     | Major    |             |       |
 
 
 ## Authentication
 
 | Feature                        | Status | Severity | Environment | Notes |
 |--------------------------------|--------|----------|-------------|-------|
-| Login with valid credentials   | ⬜     | Critical |             |       |
-| Login with invalid credentials | ⬜     | Critical |             |       |
-| Session expiry / auto-logout   | ⬜     | Major    |             |       |
-| Logout                         | ⬜     | Major    |             |       |
-| 2FA — setup (enable/scan QR)   | ⬜     | Critical |             |       |
-| 2FA — login with valid code    | ⬜     | Critical |             |       |
-| 2FA — login with invalid code  | ⬜     | Critical |             |       |
-| 2FA — disable                  | ⬜     | Major    |             |       |
-| Change password (correct current password)        | ⬜     | Critical |             | Expect: success message |
-| Change password (wrong current password)          | ⬜     | Major    |             | Expect: "Current password is incorrect" warning |
-| Change password (new passwords do not match)      | ⬜     | Major    |             | Expect: "New passwords don't match" warning |
+| Login with valid credentials   | ✅     | Critical |             |       |
+| Login with invalid credentials | ✅     | Critical |             |       |
+| Session expiry / auto-logout   | ✅     | Major    |             |       |
+| Logout                         | ✅     | Major    |             |       |
+| 2FA — setup (enable/scan QR)   | ✅     | Critical |             |       |
+| 2FA — login with valid code    | ✅     | Critical |             |       |
+| 2FA — login with invalid code  | ✅     | Critical |             |       |
+| 2FA — disable                  | ✅     | Major    |             |       |
+| Change password (correct current password)        | ✅     | Critical |             | Expect: success message |
+| Change password (wrong current password)          | ✅     | Major    |             | Expect: "Current password is incorrect" warning |
+| Change password (new passwords do not match)      | ✅     | Major    |             | Expect: "New passwords don't match" warning |
 
 ## Profile
 
@@ -81,14 +81,13 @@
 |------------------------------------------------------|--------|----------|-------------|-------|
 | Create profile                                       | ✅     | Major    | Windows     |       |
 | Edit profile (name, address, reply-to, signature)    | ✅     | Major    | Windows     |       |
-| Set profile as default                               | ⬜     | Major    |             |       |
-| Delete profile                                       | ✅     | Major    | Windows     |       |
-| Delete auto-created profile (expect: warning, profile kept) | ⬜     | Minor    |             | Should show a warning message |
-| Duplicate profile rejected (same address + SMTP)     | ⬜     | Minor    |             | Should show a warning message |
-| Profile auto-deleted when linked IMAP server removed | ⬜     | Major    |             |       |
-| Profile auto-deleted when linked SMTP server removed | ⬜     | Major    |             |       |
-| Correct profile shown in compose "From" dropdown     | ⬜     | Major    |             |       |
-| Profile signature inserted on compose                | ⬜     | Minor    |             |       |
+| Set profile as default                               | ✅     | Major    |             |       |
+| Delete profile                                       | ⚠️     | Major    | Windows     | Deletes a profile without showing any warning message      |
+| Delete default profile (expect: warning of default profile deletion)  | ❌     | Minor    |             | Should show a warning message |
+| Duplicate profile rejected (same address + SMTP)     | ✅     | Minor    |             | Should show a warning message |
+| Profile auto-deleted when linked SMTP server removed | ✅     | Major    |             |       |
+| Correct profile shown in compose "From" dropdown     | ✅     | Major    |             |       |
+| Profile signature inserted on compose                | ✅     | Minor    |             |       |
 
 ## Folders
 
@@ -96,7 +95,7 @@
 |------------------------------------------|--------|----------|-------------------------|-------|
 | Create top-level folder                  | ✅     | Major    | Windows, Ubuntu, Debian |       |
 | Create subfolder (depth 1)               | ✅     | Major    | Windows, Ubuntu, Debian |       |
-| Create subfolder (depth 2+)              | ❌     | Major    | Windows, Ubuntu, Debian | Subfolder of a subfolder fails |
+| Create subfolder (depth 2+)              | ✅     | Major    | Windows, Ubuntu, Debian |       |
 | Rename folder                            | ✅     | Minor    | Windows, Ubuntu, Debian |       |
 | Rename subfolder                         | ⬜     | Minor    |                         |       |
 | Delete empty folder                      | ✅     | Major    | Windows, Ubuntu, Debian |       |
