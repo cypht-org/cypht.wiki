@@ -83,7 +83,7 @@
 | Edit profile (name, address, reply-to, signature)    | ✅     | Major    | Windows     |       |
 | Set profile as default                               | ✅     | Major    |             |       |
 | Delete profile                                       | ⚠️     | Major    | Windows     | Deletes a profile without showing any warning message      |
-| Delete default profile (expect: warning of default profile deletion)  | ❌     | Minor    |             | Should show a warning message |
+| Delete default profile (expect: warning of default profile deletion)  | ⚠️     | Minor    |             | Should show a warning message - no message displayed|
 | Duplicate profile rejected (same address + SMTP)     | ✅     | Minor    |             | Should show a warning message |
 | Profile auto-deleted when linked SMTP server removed | ✅     | Major    |             |       |
 | Correct profile shown in compose "From" dropdown     | ✅     | Major    |             |       |
@@ -91,62 +91,66 @@
 
 ## Folders
 
-| Feature                                  | Status | Severity | Environment             | Notes |
-|------------------------------------------|--------|----------|-------------------------|-------|
-| Create top-level folder                  | ✅     | Major    | Windows, Ubuntu, Debian |       |
-| Create subfolder (depth 1)               | ✅     | Major    | Windows, Ubuntu, Debian |       |
-| Create subfolder (depth 2+)              | ✅     | Major    | Windows, Ubuntu, Debian |       |
-| Rename folder                            | ✅     | Minor    | Windows, Ubuntu, Debian |       |
-| Rename subfolder                         | ⬜     | Minor    |                         |       |
-| Delete empty folder                      | ✅     | Major    | Windows, Ubuntu, Debian |       |
-| Delete folder containing subfolders      | ❌     | Major    | Windows, Ubuntu, Debian |       |
-| Expand / collapse folder tree            | ⬜     | Minor    |                         |       |
-| Folder ACL / permissions                 | ⬜     | Minor    |                         |       |
+| Feature                                      | Status | Severity | Environment             | Notes |
+|----------------------------------------------|--------|----------|-------------------------|-------|
+| Create top-level folder                      | ✅     | Major    | Windows, Ubuntu, Debian |       |
+| Create subfolder (depth 1)                   | ✅     | Major    | Windows, Ubuntu, Debian |       |
+| Create subfolder (depth 2+)                  | ✅     | Major    | Windows, Ubuntu, Debian |       |
+| Rename folder                                | ⚠️     | Minor    | Windows, Ubuntu, Debian | Can't rename Sent folder with some IMAP servers. We are sometimes having this warning in the logs: `Warning:  hex2bin(): Input string must be hexadecimal string in /var/www/html/cypht/modules/imap/functions.php on line 1315`
+      |
+| Rename subfolder                             | ✅     | Minor    |                         |       |
+| Delete empty folder  (top-level)             | ⚠️     | Major    | Windows, Ubuntu, Debian | Can't delete Sent folder,same error as for renaming      |
+| Delete empty subfolder folder                | ✅     | Major    | Windows, Ubuntu, Debian |       |
+| Delete top-level folder containing subfolders| ✅     | Major    | Windows, Ubuntu, Debian |       |
+| Delete  subfolder containing other subfolders| ✅     | Major    | Windows, Ubuntu, Debian |       |
+| Expand / collapse folder tree                | ✅     | Minor    |                         |       |
+| Setting special folders (Sent, Draft, etc.)  | ⚠️     | Minor    |                         | Setting Sent folder as Sent folder doesn't work, but works with other names      |
 
 ## Emails
 
 | Feature                              | Status | Severity | Environment             | Notes |
 |--------------------------------------|--------|----------|-------------------------|-------|
 | Receive emails                       | ✅     | Critical | Windows                 |       |
-| Send email (profile exists)          | ✅     | Critical | Windows                 |       |
-| Send email (no profile configured)   | ⬜     | Major    |                         |       |
-| Reply                                | ⬜     | Critical |                         |       |
-| Reply All                            | ⬜     | Critical |                         |       |
+| Send email (profile exists)          | ✅     | Critical | Windows                 | save email in sent folder if configured      |
+| Send email (no profile configured)   | ✅     | Major    |                         | Expected: Email sent but can't be saved in sent folder      |
+| Reply                                | ✅     | Critical |                         |       |
+| Reply All                            | ✅     | Critical |                         |       |
 | Forward — edit as new message        | ✅     | Major    | Windows, Ubuntu, Debian | See Prerequisites for attachment folder ownership |
 | Forward — as message attachment      | ✅     | Major    | Windows, Ubuntu, Debian | See Prerequisites |
 | Compose with attachment              | ✅     | Major    | Windows, Ubuntu, Debian | See Prerequisites |
 | Save draft                           | ✅     | Major    | Windows                 |       |
-| Save draft with attachment           | ⬜     | Major    |                         | See Prerequisites for attachment folder ownership |
-| Auto-save draft (compose page)       | ⬜     | Minor    |                         |       |
+| Save draft with attachment           | ✅     | Major    |                         | See Prerequisites for attachment folder ownership |
+| Auto-save draft (compose page)       | ✅     | Minor    |                         |       |
 | Mark as read                         | ✅     | Minor    | Windows                 |       |
-| Mark as unread                       | ⬜     | Minor    |                         |       |
-| Flag / star message                  | ⬜     | Minor    |                         |       |
-| Unflag / unstar message              | ⬜     | Minor    |                         |       |
-| Delete message (to trash)            | ⬜     | Major    |                         |       |
-| Delete message (permanent)           | ⬜     | Major    |                         |       |
-| Move message (same server)           | ⬜     | Major    |                         |       |
-| Move message (cross-server)          | ⬜     | Major    |                         |       |
-| Copy message                         | ⬜     | Minor    |                         |       |
-| Archive message                      | ⬜     | Minor    |                         |       |
-| Snooze message                       | ⬜     | Minor    |                         |       |
-| Unsnooze message                     | ⬜     | Minor    |                         |       |
-| Download message as .eml             | ⬜     | Minor    |                         |       |
-| Download attachment                  | ⬜     | Minor    |                         |       |
-| Inline message preview               | ⬜     | Minor    |                         |       |
-| Search messages                      | ⬜     | Major    |                         |       |
+| Mark as unread                       | ✅     | Minor    |                         |       |
+| Flag / star message                  | ✅     | Minor    |                         |       |
+| Unflag / unstar message              | ✅     | Minor    |                         |       |
+| Delete message (moved to trash)      | ✅     | Major    |                         | if the Trash folder is not configured, it's deleted permanently      |
+| Delete (one/multiple) message (permanent)  | ✅     | Major    |                         | Delete from Trash folder      |
+| Move message (one/multiple) (same server)           | ✅     | Major    |                         |       |
+| Move message (one/multiple) (cross-server)          | ✅     | Major    |                         |       |
+| Copy message (one/multiple)          | ✅     | Minor    |                         |       |
+| Archive message                      | ✅     | Minor    |                         | Requires Archive folder already configured      |
+| Snooze message                       | ✅     | Minor    |                         | Requires `Enable Snooze functionality` from Settings -> Site      |
+| Unsnooze message                     | ❌     | Minor    |                         | No way to unsooze a message in Cypht      |
+| Download message as .eml             | ✅     | Minor    |                         |       |
+| Download attachment                  | ✅     | Minor    |                         |       |
+| Inline message preview               | ⚠️     | Minor    |                         | Ongoing work here: https://github.com/cypht-org/cypht/pull/1930      |
+| Search messages (simple search)      | ✅     | Major    |                         |       |
+| Search messages (advanced search)    | ✅     | Major    |                         |       |
 | Block sender (from message headers)  | ⚠️     | Minor    | Windows                 | Requires Sieve support; button click does not block |
-| Screen email / Dislike               | ⚠️     | Minor    | Windows                 | Document actual vs expected result |
-| Pagination (large mailbox)           | ⬜     | Minor    |                         |       |
+| Screen email / Dislike               | ⬜     | Minor    | Windows                 | Document actual vs expected result |
+| Pagination (large mailbox)           | ✅     | Minor    |                         |       |
 
 ## Tags
 
 | Feature                    | Status | Severity | Environment | Notes |
 |----------------------------|--------|----------|-------------|-------|
-| Add tag to message         | ⬜     | Minor    |             |       |
-| Remove tag from message    | ⬜     | Minor    |             |       |
-| Edit tag (rename)          | ⬜     | Minor    |             |       |
-| Delete tag                 | ⬜     | Minor    |             | Expect: confirmation prompt before deletion |
-| Filter message list by tag | ⬜     | Minor    |             |       |
+| Add tag to message         | ✅     | Minor    |             |       |
+| Remove tag from message    | ✅     | Minor    |             |       |
+| Edit tag (rename)          | ✅     | Minor    |             |       |
+| Delete tag                 | ⚠️     | Minor    |             | No confirmation prompt before deletion |
+| Filter message list by tag | ✅     | Minor    |             |       |
 
 ## Sieve Filters
 
@@ -175,8 +179,8 @@
 
 | Feature             | Status | Severity | Environment | Notes |
 |---------------------|--------|----------|-------------|-------|
-| Add JMAP server     | ⬜     | Critical |             |       |
-| Remove JMAP server  | ⬜     | Major    |             |       |
+| Add JMAP server     | ✅     | Critical |             |       |
+| Remove JMAP server  | ✅     | Major    |             |       |
 
 ## Profile
 
@@ -186,25 +190,24 @@
 |------------------------------------------------------|--------|----------|-------------|-------|
 | Create profile                                       | ✅     | Major    | Windows     |       |
 | Edit profile (name, address, reply-to, signature)    | ✅     | Major    | Windows     |       |
-| Set profile as default                               | ⬜     | Major    |             |       |
+| Set profile as default                               | ✅     | Major    |             |       |
 | Delete profile                                       | ✅     | Major    | Windows     |       |
-| Delete auto-created profile (expect: warning, profile kept) | ⬜     | Minor    |             |       |
-| Duplicate profile rejected (same address + SMTP)     | ⬜     | Minor    |             |       |
-| Profile auto-deleted when linked IMAP server removed | ⬜     | Major    |             |       |
-| Profile auto-deleted when linked SMTP server removed | ⬜     | Major    |             |       |
-| Correct profile shown in compose "From" dropdown     | ⬜     | Major    |             |       |
-| Profile signature inserted on compose                | ⬜     | Minor    |             |       |
+| Delete auto-created profile                          | ✅     | Minor    |             |       |
+| Duplicate profile rejected (same address + SMTP)     | ✅     | Minor    |             |       |
+| Profile auto-deleted when linked SMTP server removed | ✅     | Major    |             |       |
+| Correct profile shown in compose "From" dropdown     | ✅     | Major    |             |       |
+| Profile signature inserted on compose                | ✅     | Minor    |             |       |
 
 ## Folders
 
 | Feature                             | Status | Severity | Environment | Notes |
 |-------------------------------------|--------|----------|-------------|-------|
 | Create folder                       | ✅     | Major    | Windows     |       |
-| Create subfolder (depth 2+)         | ⬜     | Major    |             |       |
+| Create subfolder (depth 2+)         | ✅     | Major    |             |       |
 | Rename folder                       | ✅     | Minor    | Windows     |       |
-| Rename subfolder                    | ⬜     | Minor    |             |       |
+| Rename subfolder                    | ✅     | Minor    |             |       |
 | Delete folder                       | ✅     | Major    | Windows     |       |
-| Delete folder containing subfolders | ⬜     | Major    |             |       |
+| Delete folder containing subfolders | ✅     | Major    |             |       |
 
 ## Emails
 
@@ -236,9 +239,9 @@
 
 | Feature                  | Status | Severity | Environment | Notes |
 |--------------------------|--------|----------|-------------|-------|
-| Add tag to message       | ⬜     | Minor    |             |       |
-| Remove tag from message  | ⬜     | Minor    |             |       |
-| Edit / delete tag        | ⬜     | Minor    |             |       |
+| Add tag to message       | ✅     | Minor    |             |       |
+| Remove tag from message  | ✅     | Minor    |             |       |
+| Edit / delete tag        | ✅     | Minor    |             |       |
 
 ## Block List / Sieve
 
