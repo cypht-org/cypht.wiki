@@ -96,8 +96,7 @@
 | Create top-level folder                      | ✅     | Major    | Windows, Ubuntu, Debian |       |
 | Create subfolder (depth 1)                   | ✅     | Major    | Windows, Ubuntu, Debian |       |
 | Create subfolder (depth 2+)                  | ✅     | Major    | Windows, Ubuntu, Debian |       |
-| Rename folder                                | ⚠️     | Minor    | Windows, Ubuntu, Debian | Can't rename Sent folder with some IMAP servers. We are sometimes having this warning in the logs: `Warning:  hex2bin(): Input string must be hexadecimal string in /var/www/html/cypht/modules/imap/functions.php on line 1315`
-      |
+| Rename folder                                | ⚠️     | Minor    | Windows, Ubuntu, Debian | Can't rename Sent folder with some IMAP servers. We are sometimes having this warning in the logs: `Warning:  hex2bin(): Input string must be hexadecimal string in /var/www/html/cypht/modules/imap/functions.php on line 1315`|
 | Rename subfolder                             | ✅     | Minor    |                         |       |
 | Delete empty folder  (top-level)             | ⚠️     | Major    | Windows, Ubuntu, Debian | Can't delete Sent folder,same error as for renaming      |
 | Delete empty subfolder folder                | ✅     | Major    | Windows, Ubuntu, Debian |       |
