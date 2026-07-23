@@ -4,4 +4,7 @@ This is a work in progress, so there isn't much to see here yet. You can find lo
 
 https://cypht.org
 
-Have a question, comment, or problem? Feel free to send me an E-mail at jason at cypht dot org, or submit an issue to the github tracker, or join us in the community chat: https://gitter.im/cypht-org/community
+Have a question, comment, or problem? Please do reach out: 
+* submit an issue to the github tracker
+* join us in the community chat: https://gitter.im/cypht-org/community
+* join us for [Monthly Community Meetings](https://github.com/cypht-org/cypht/wiki/Monthly-Community-Meetings) (recordings of previous months are available)
