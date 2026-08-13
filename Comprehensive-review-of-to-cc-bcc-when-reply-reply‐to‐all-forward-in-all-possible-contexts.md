@@ -32,7 +32,7 @@ Last update: 2025-12-27
 | 20  | Reply with all recipients in Bcc (me as last) | To: -<br>CC: -<br>Bcc: christian@example.com <br>bob@example.com<br>alfred@example.com(me)<br>From: alice@example.com | Reply | To: alice@example.com | ✅ Working |
 | 21 | Email from self | To: lucas@example.com<br>From: lucas@example.com | Reply | To: lucas@example.com | ✅ Working |
 | 22  | Reply with me in To and in Cc (This is allowed by most e-mail client. Is it a bug ?) | To: lucas@example.com, bob@example.com, alfred@example.com(me)<br>CC: alfred@example.com(me)<br>From: alice@example.com | Reply | To: alice@example.com | ✅ Working |
-| 23  | Basic reply All with single recipient | To: alfred@example.com(me)<br>From: alice@example.com | Reply All | To: alice@example.com | ❌ Reply All should be disabled in this case |
+| 23  | Basic reply All with single recipient | To: alfred@example.com(me)<br>From: alice@example.com | Reply All | To: alice@example.com | ✅ Working |
 | 24  | Reply All when other in To (two recipients) me as first recipient | To: alfred@example.com(me), lucas@example.com<br>From: alice@example.com | Reply All | To: alice@example.com<br>Cc: lucas@example.com | ✅ Working |
 | 25  | Reply All when other in To (two recipients) me as last recipient | To: lucas@example.com, alfred@example.com(me)<br>From: alice@example.com | Reply All | To: alice@example.com<br>Cc: lucas@example.com | ✅ Working |
 | 26  | Reply All with others (more than 2) in To and me as first recipient | To: alfred@example.com(me), bob@example.com, lucas@example.com<br>From: alice@example.com | Reply All | To: alice@uaclab.uk<br>Cc: bob@example.com, lucas@example.com | ✅ Working |
